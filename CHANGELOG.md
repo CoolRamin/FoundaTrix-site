@@ -3,6 +3,25 @@
 Every release of FoundaTrix Studio in the Microsoft Store, newest first. The same notes are on the website at
 https://www.foundatrix.com/whats-new/, which is the authoritative copy; this file mirrors it for readers of this repository.
 
+## Version 1.193 (December 13, 2026)
+
+An independent audit of the whole program, worked examples in the cloud, model files from your AI assistant, notices that fade, and a view that frames your model closely.
+
+### In this release
+
+- **An independent audit of the whole program.** Results that change: an allowable-stress wind uplift combination of a vessel, exchanger or pipe support resists with six tenths of the dead load (PIP STC01015); a horizontal vessel's or exchanger's wind is never below 16 psf, and its wind across the unit is shared half to each pier; the overturning and sliding lamps judge each combination against its own required ratio; the report's cover says NOT OK wherever its lamp is red. The User's Manual lists every correction.
+- An octagonal footing loaded straight at a corner is no longer reported overturning, and the stability tables print "> 1000" where nothing overturns or slides.
+- **Steel design** (Premium) — an ASTM A500 Grade C round tube at 50 ksi, an A1085 tube at its nominal wall (AISC 360-22 Section B4.2), a pipe's tabulated radius of gyration, Section H1.2's increase of Cb in tension, and a torque left only by the analysis's round-off taken as none.
+- **Worked examples** (free account) — the cloud browser's new Examples list holds worked examples for every signed-in engineer. Open a foundation model of one as your own copy, not linked to the example, and save it into one of your own jobs.
+- **File > Open Model File** — a model your AI assistant wrote to a file opens as a new model, not yet saved, checked and built as the cloud would build it, with a progress window and Cancel. It is the way to hand the program a model where the assistant's workspace cannot reach the cloud. A large footing can also travel between your computer and your assistant as a file. [About AI assistants](https://www.foundatrix.com/#assistant)
+- **Notices that fade** tell you what just happened, at the foot of the Studio: a save, a finished run and how its footings came out, results going out of date, a request from an AI assistant.
+- The view: Zoom Extents and the standard views frame what is drawn as closely as the window allows, Zoom Window draws its window as a rectangle on the screen, the wheel zooms toward the model at a steady rate, and name labels no longer stand over one another.
+- The title bar names a cloud model's job and model, and opening a model from the cloud shows its steps in a progress window once it takes more than a second.
+- A wizard page shows the first sentence of its explanation and opens the whole of it from a **?** beside its heading.
+- The software the program is built on is updated, the package carrying the .NET runtime that corrects a published security weakness.
+
+In the Microsoft Store as version 1.1.93.0.
+
 ## Version 1.168 (November 7, 2026)
 
 Footing loads read from a StruTrix Studio structure, a view that turns about your model, and the User's Manual rearranged.

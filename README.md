@@ -6,7 +6,7 @@ under columns, vessels, heat exchangers, substation equipment and pipe supports.
 rigid base exactly, a partly lifted base included, checks overturning and sliding, and designs the concrete to ACI 318-19.
 The analysis, the design and the calculation report are free, with no limit on model size or time and no account required.
 
-**Latest version: 1.168 (November 7, 2026).** [Website](https://www.foundatrix.com/) ·
+**Latest version: 1.193 (December 13, 2026).** [Website](https://www.foundatrix.com/) ·
 [Features](https://www.foundatrix.com/features/) · [What's new](https://www.foundatrix.com/whats-new/) ·
 [Changelog](CHANGELOG.md) · [Microsoft Store](https://apps.microsoft.com/detail/9PN2N2M02389)
 
@@ -38,14 +38,24 @@ The analysis, the design and the calculation report are free, with no limit on m
   beside its clause; free, the firm's name and logo on it Pro.
 - **Exchange** (Pro): export to IFC 4.3, and to Revit as native elements through the included Revit add-in.
 - **Cloud and AI** (free account): cloud jobs shared with PileTrix Studio and StruTrix Studio, version history, a recycle
-  bin, and a connector through which your own AI assistant creates foundations and runs what-if analyses that only you
-  apply.
+  bin, worked examples to open as your own copy, and a connector through which your own AI assistant creates foundations
+  and runs what-if analyses that only you apply. Where the assistant's workspace cannot reach the cloud, File > Open Model
+  File opens a model it wrote to a file, checked and built as the cloud would build it.
+- **A Studio that keeps you informed**: notices that fade say what just happened (a save, a finished run, results out of
+  date), and Zoom Extents, the standard views and Zoom Window frame the model closely.
 
-## New in version 1.168
+## New in version 1.193
 
-- File > Import > From StruTrix Studio: footing loads read from a StruTrix Studio structure saved in the same cloud job.
-- With nothing selected, the view turns about the centre of the model, and a pan holds the point pressed on.
-- The User's Manual rearranged in seventeen sections, with a pictured tutorial.
+- An independent audit of the whole program. Results that change include an allowable-stress wind uplift combination of a
+  vessel, exchanger or pipe support resisting with six tenths of the dead load (PIP STC01015), a horizontal vessel's or
+  exchanger's wind never below 16 psf and shared half to each pier across the unit, the overturning and sliding lamps
+  judging each combination against its own required ratio, and the report's cover saying NOT OK wherever its lamp is red.
+- Steel design: A500 Grade C round tubes at 50 ksi, A1085 tubes at their nominal wall (AISC 360-22 Section B4.2), a
+  pipe's tabulated radius of gyration, and Section H1.2's increase of Cb in tension.
+- Worked examples in the cloud browser, opened as your own copy.
+- File > Open Model File: a model your AI assistant wrote to a file, opened as a new model with progress and Cancel.
+- Notices that fade; a view that frames the model closely; name labels that no longer overlap; the title bar naming a
+  cloud model's job and model.
 
 Every release's notes are in [CHANGELOG.md](CHANGELOG.md) and on the website's
 [What's new](https://www.foundatrix.com/whats-new/) page.
@@ -54,6 +64,12 @@ Every release's notes are in [CHANGELOG.md](CHANGELOG.md) and on the website's
 
 - **Can FoundaTrix Studio read loads from a structural analysis?** Yes: since version 1.168 it reads a StruTrix Studio
   structure's support reactions from the same cloud job (Pro, with a StruTrix Studio subscription or trial of your own).
+- **Are there worked examples?** Yes: since version 1.193 the cloud browser's Examples list holds worked examples for every
+  signed-in engineer (a free account). Open one as your own copy, not linked to the example, and save it into one of your
+  own jobs.
+- **Can my AI assistant hand me a model without the cloud?** Yes: ask it for a model file and open it with File > Open
+  Model File. The program checks and builds it as the cloud would, and opens it as a new model that is not saved yet. How
+  to connect an assistant is in the program's User's Manual.
 - **Does it model the soil?** No. The bearing pressure is solved under a rigid base; the allowable bearing pressure and the
   other geotechnical inputs are taken as given. For a foundation on piles, the piles' own soil response comes from their
   PileTrix Studio analyses.
@@ -71,9 +87,10 @@ also the public place to report a bug in the program or ask for a feature: see
 
 **With every Store release**, update together: a new card on top of `src/whats-new/index.html`, the same notes on top of
 [CHANGELOG.md](CHANGELOG.md), this README's "Latest version", "What FoundaTrix Studio does", "New in version" and "Common
-questions", `src/llms.txt`, and the repository's GitHub description and topics where the headline features change. AI
-search tools read this README as the program's description, so a feature missing here reads to them as a feature the
-program lacks.
+questions", `src/llms.txt` (its "Latest version"), the home page's announce bar and its JSON-LD `softwareVersion`, the
+`lastmod` of every page changed in `src/sitemap.xml`, and the repository's GitHub description and topics where the
+headline features change. AI search tools read this README as the program's description, so a feature missing here
+reads to them as a feature the program lacks.
 
 ## Scope of this repository
 
@@ -167,6 +184,7 @@ saved as WebP at quality 84 to 86; then update the `<img>` `width`, `height` and
 | Privacy and terms URLs in the program and the Store listing | Since 2026-10-11 they point at this site's `/privacy/` and `/terms/`; the copies on ramisoftsolutions.com are no longer linked by the program | Settled |
 | Free, with no limits, for real projects | Home: the description and `og:description`, the announce bar, the hero's assurances (No size limit), the free section (its heading and text, and two tiles: No limit on model size, Made for real projects), the Free plan; `/pricing/`: the description, `og:title`, the headline, the Free plan, three questions (model size, real projects, a catch), the closing; Features: its description; `src/llms.txt`; the JSON-LD on Home (SoftwareApplication) and `/pricing/` (FAQPage) | Stated on 2026-11-07 at the owner's word, as www.strutrix.com does. Each claim was checked in the program's source that day: nothing caps the number of footings, pedestals, loads or combinations, at any tier; the free part has no time limit (it is not a trial); the free report carries no tier marking, so the site says the free version adds no watermark (the report is stamped NOT A DESIGN when its results are not a design, an engineering marking unrelated to the plan, so never write "never watermarked"); the terms of use restrict no commercial use. No model size the program was developed or timed on is claimed: that number is StruTrix Studio's. The FAQ's JSON-LD is worked from the page's own questions: change a question, change the block. Never write "free to start" |
 | The Pro split | Home `#pro`, `#structure-link`, `#plans`; `/pricing/`; Features | The wizards, the steel design of stands and racks, the firm's name and logo on the report, IFC and Revit export and the job map; a foundation on piles (with PileTrix Studio's subscription or trial too) and loads from a StruTrix Studio structure (with StruTrix Studio's). The calculation report itself is free for everyone since program 1.148 (first in the Store with 1.161) |
+| When Pro goes on sale | Home `#plans` (the Pro card's small print); `/pricing/` (the Pro card's small print, the question "What does Pro cost?" and its JSON-LD); `src/llms.txt` | Since 2026-12-13 (program 1.193, which contains the purchase in the program, with sales not yet open) each says Pro is "sold by our merchant of record once sales open". The day sales open, reword all of them to say it is sold now, and add the purchase to the release notes of the update that announces it |
 | Loads from StruTrix Studio | Home `#structure-link`; Features `#structure-link`; `/pricing/` (the Pro plan and the comparison); `/whats-new/` (1.168) | Open to every engineer with Pro since program 1.164, first in the Store with 1.168 (2026-11-07); described from the manual's section 6.5. No picture yet: a screenshot of the import from a fictional job could join the Home section |
 
 The privacy policy and terms of use are the same text as the pages published on
