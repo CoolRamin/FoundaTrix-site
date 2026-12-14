@@ -5,11 +5,11 @@ https://www.foundatrix.com/whats-new/, which is the authoritative copy; this fil
 
 ## Version 1.193 (December 13, 2026)
 
-An independent audit of the whole program, worked examples in the cloud, model files from your AI assistant, notices that fade, and a view that frames your model closely.
+The whole program debugged and improved, worked examples in the cloud, model files from your AI assistant, notices that fade, and a view that frames your model closely.
 
 ### In this release
 
-- **An independent audit of the whole program.** Results that change: an allowable-stress wind uplift combination of a vessel, exchanger or pipe support resists with six tenths of the dead load (PIP STC01015); a horizontal vessel's or exchanger's wind is never below 16 psf, and its wind across the unit is shared half to each pier; the overturning and sliding lamps judge each combination against its own required ratio; the report's cover says NOT OK wherever its lamp is red. The User's Manual lists every correction.
+- **The whole program debugged and improved.** Results that change: an allowable-stress wind uplift combination of a vessel, exchanger or pipe support resists with six tenths of the dead load (PIP STC01015); a horizontal vessel's or exchanger's wind is never below 16 psf, and its wind across the unit is shared half to each pier; the overturning and sliding lamps judge each combination against its own required ratio; the report's cover says NOT OK wherever its lamp is red. The User's Manual lists every correction.
 - An octagonal footing loaded straight at a corner is no longer reported overturning, and the stability tables print "> 1000" where nothing overturns or slides.
 - **Steel design** (Premium) — an ASTM A500 Grade C round tube at 50 ksi, an A1085 tube at its nominal wall (AISC 360-22 Section B4.2), a pipe's tabulated radius of gyration, Section H1.2's increase of Cb in tension, and a torque left only by the analysis's round-off taken as none.
 - **Worked examples** (free account) — the cloud browser's new Examples list holds worked examples for every signed-in engineer. Open a foundation model of one as your own copy, not linked to the example, and save it into one of your own jobs.

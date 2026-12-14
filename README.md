@@ -46,7 +46,7 @@ The analysis, the design and the calculation report are free, with no limit on m
 
 ## New in version 1.193
 
-- An independent audit of the whole program. Results that change include an allowable-stress wind uplift combination of a
+- The whole program debugged and improved. Results that change include an allowable-stress wind uplift combination of a
   vessel, exchanger or pipe support resisting with six tenths of the dead load (PIP STC01015), a horizontal vessel's or
   exchanger's wind never below 16 psf and shared half to each pier across the unit, the overturning and sliding lamps
   judging each combination against its own required ratio, and the report's cover saying NOT OK wherever its lamp is red.
