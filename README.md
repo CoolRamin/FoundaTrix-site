@@ -6,7 +6,7 @@ under columns, vessels, heat exchangers, substation equipment and pipe supports.
 rigid base exactly, a partly lifted base included, checks overturning and sliding, and designs the concrete to ACI 318-19.
 The analysis, the design and the calculation report are free, with no limit on model size or time and no account required.
 
-**Latest version: 1.193 (December 13, 2026).** [Website](https://www.foundatrix.com/) ·
+**Latest version: 1.215 (December 27, 2026).** [Website](https://www.foundatrix.com/) ·
 [Features](https://www.foundatrix.com/features/) · [What's new](https://www.foundatrix.com/whats-new/) ·
 [Changelog](CHANGELOG.md) · [Microsoft Store](https://apps.microsoft.com/detail/9PN2N2M02389)
 
@@ -30,7 +30,8 @@ The analysis, the design and the calculation report are free, with no limit on m
 - **Steel stands and racks** (Pro) analysed as 3D frames by the direct analysis method and designed to AISC 360-22,
   base plates to AISC Design Guide 1, with a member detail that works every check equation by equation.
 - **Foundations on piles** (Pro, with a PileTrix Studio subscription or trial): pile models copied from the job's
-  PileTrix Studio analyses and the rigid cap analysed on its piles under every combination.
+  PileTrix Studio analyses, the rigid cap analysed on its piles under every combination, and its concrete designed to ACI
+  318-19: bars, one-way and two-way shear, and a deep cap by a strut-and-tie model drawn inside it.
 - **Loads from StruTrix Studio** (Pro, with a StruTrix Studio subscription or trial): a StruTrix Studio structure saved
   in the same cloud job gives the model its loads, its supports' reactions read by load case or as its combinations,
   placing a footing at each support or loading the pedestals there, its latest saved version taken before every run.
@@ -44,18 +45,13 @@ The analysis, the design and the calculation report are free, with no limit on m
 - **A Studio that keeps you informed**: notices that fade say what just happened (a save, a finished run, results out of
   date), and Zoom Extents, the standard views and Zoom Window frame the model closely.
 
-## New in version 1.193
+## New in version 1.215
 
-- The whole program debugged and improved. Results that change include an allowable-stress wind uplift combination of a
-  vessel, exchanger or pipe support resisting with six tenths of the dead load (PIP STC01015), a horizontal vessel's or
-  exchanger's wind never below 16 psf and shared half to each pier across the unit, the overturning and sliding lamps
-  judging each combination against its own required ratio, and the report's cover saying NOT OK wherever its lamp is red.
-- Steel design: A500 Grade C round tubes at 50 ksi, A1085 tubes at their nominal wall (AISC 360-22 Section B4.2), a
-  pipe's tabulated radius of gyration, and Section H1.2's increase of Cb in tension.
-- Worked examples in the cloud browser, opened as your own copy.
-- File > Open Model File: a model your AI assistant wrote to a file, opened as a new model with progress and Cancel.
-- Notices that fade; a view that frames the model closely; name labels that no longer overlap; the title bar naming a
-  cloud model's job and model.
+- Results that change: a cap on piles in sand, in clay or in layered soil, from the corrected soil response it shares with
+  PileTrix Studio. Run it again; footings on soil are unchanged.
+- A design's footings can be read by StruTrix Studio's seismic evaluation of an existing building by ASCE 41-23.
+- Since version 1.212: pile caps designed to ACI 318-19 (Pro), deep ones by strut and tie; two-way shear of a footing on its
+  shortest critical section; and Pro models saved to a file on your computer.
 
 Every release's notes are in [CHANGELOG.md](CHANGELOG.md) and on the website's
 [What's new](https://www.foundatrix.com/whats-new/) page.
@@ -76,8 +72,8 @@ Every release's notes are in [CHANGELOG.md](CHANGELOG.md) and on the website's
 - **Is it free?** The modelling, the bearing pressure, stability and ACI 318-19 design, and the calculation report are free,
   with no limit on model size or time, no watermark added and no account. It is professional software for real projects,
   not a student or evaluation edition. Pro features are a separate set, free to try.
-- **Is a pile cap's concrete designed?** Not yet: a foundation on piles is analysed and its piles judged, and the cap's
-  concrete design on the piles' reactions is the next version's.
+- **Is a pile cap's concrete designed?** Yes, since version 1.212, to ACI 318-19 (Pro, with a PileTrix Studio subscription or
+  trial): its bars, one-way shear, two-way shear about pedestals and piles, and a deep cap by the strut-and-tie method.
 
 ## About this repository
 
@@ -166,7 +162,9 @@ its companion: the same generic conversation running what-if versions of a footi
 proposal in the program's Assistant Requests pane with Apply and Decline, the desktop link's real tool names on it.
 `src/images/pile-cap.svg` (the same day, program 1.127 and later) illustrates a foundation on piles: a cap on nine piles
 coloured by their axial ratio, generated as an isometric drawing rather than captured; a screenshot of a real pile cap
-from a fictional job can replace it. `src/images/hero-foundation.svg` (the hero's
+from a fictional job can replace it. Since 2026-12-27 (program 1.215) Features alone shows it; the home page's `#piles` and
+Features show `src/images/screens/pile-cap-struts.webp`, a real capture of a fictional job's deep cap and its strut-and-tie
+model, cut from the Store listing's picture. `src/images/hero-foundation.svg` (the hero's
 illustration, a combined footing), `src/images/types/*.svg` (the six foundation types, `type-pilecap.svg` added
 2026-10-20 in the same isometric style) and
 `src/images/foundatrix-mark.svg` / `src/favicon.svg` (the program's own mark, converted from its
@@ -183,7 +181,7 @@ saved as WebP at quality 84 to 86; then update the `<img>` `width`, `height` and
 | Download link (Microsoft Store) | `src/index.html`, `#download` section, and every "Download" button (`/#download`) | Settled 2026-10-11: the button links the Store listing, `https://apps.microsoft.com/detail/9PN2N2M02389` (Store ID 9PN2N2M02389), with the site's own Store-bag button rather than Microsoft's badge image, which the strict CSP (`img-src 'self'`) would need hosting locally |
 | Privacy and terms URLs in the program and the Store listing | Since 2026-10-11 they point at this site's `/privacy/` and `/terms/`; the copies on ramisoftsolutions.com are no longer linked by the program | Settled |
 | Free, with no limits, for real projects | Home: the description and `og:description`, the announce bar, the hero's assurances (No size limit), the free section (its heading and text, and two tiles: No limit on model size, Made for real projects), the Free plan; `/pricing/`: the description, `og:title`, the headline, the Free plan, three questions (model size, real projects, a catch), the closing; Features: its description; `src/llms.txt`; the JSON-LD on Home (SoftwareApplication) and `/pricing/` (FAQPage) | Stated on 2026-11-07 at the owner's word, as www.strutrix.com does. Each claim was checked in the program's source that day: nothing caps the number of footings, pedestals, loads or combinations, at any tier; the free part has no time limit (it is not a trial); the free report carries no tier marking, so the site says the free version adds no watermark (the report is stamped NOT A DESIGN when its results are not a design, an engineering marking unrelated to the plan, so never write "never watermarked"); the terms of use restrict no commercial use. No model size the program was developed or timed on is claimed: that number is StruTrix Studio's. The FAQ's JSON-LD is worked from the page's own questions: change a question, change the block. Never write "free to start" |
-| The Pro split | Home `#pro`, `#structure-link`, `#plans`; `/pricing/`; Features | The wizards, the steel design of stands and racks, the firm's name and logo on the report, IFC and Revit export and the job map; a foundation on piles (with PileTrix Studio's subscription or trial too) and loads from a StruTrix Studio structure (with StruTrix Studio's). The calculation report itself is free for everyone since program 1.148 (first in the Store with 1.161) |
+| The Pro split | Home `#pro`, `#structure-link`, `#plans`; `/pricing/`; Features | The wizards, the steel design of stands and racks, the firm's name and logo on the report, IFC and Revit export, the job map and sharing with an organization (corrected 2026-12-27: the site had it free with an account); a foundation on piles (with PileTrix Studio's subscription or trial too) and loads from a StruTrix Studio structure (with StruTrix Studio's). The calculation report itself is free for everyone since program 1.148 (first in the Store with 1.161) |
 | When Pro goes on sale | Home `#plans` (the Pro card's small print); `/pricing/` (the Pro card's small print, the question "What does Pro cost?" and its JSON-LD); `src/llms.txt` | Since 2026-12-13 (program 1.193, which contains the purchase in the program, with sales not yet open) each says Pro is "sold by our merchant of record once sales open". The day sales open, reword all of them to say it is sold now, and add the purchase to the release notes of the update that announces it |
 | Loads from StruTrix Studio | Home `#structure-link`; Features `#structure-link`; `/pricing/` (the Pro plan and the comparison); `/whats-new/` (1.168) | Open to every engineer with Pro since program 1.164, first in the Store with 1.168 (2026-11-07); described from the manual's section 6.5. No picture yet: a screenshot of the import from a fictional job could join the Home section |
 

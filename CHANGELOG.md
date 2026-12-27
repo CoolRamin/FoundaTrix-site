@@ -3,6 +3,46 @@
 Every release of FoundaTrix Studio in the Microsoft Store, newest first. The same notes are on the website at
 https://www.foundatrix.com/whats-new/, which is the authoritative copy; this file mirrors it for readers of this repository.
 
+## Version 1.215 (December 27, 2026)
+
+Pile caps on the corrected soil response of PileTrix Studio, and footings that StruTrix Studio's seismic evaluation can stand a building on.
+
+### Results that change
+
+- **A cap on piles in sand, in clay or in layered soil changes: run it again.** Footings on soil are unchanged.
+- In sand, a pile's lateral resistance between about one and five diameters down had read up to a quarter too high; under cyclic loading, the coefficients now follow the published chart.
+- In a layered soil, the stress at a depth is the weight of the soil actually above it, and a sand's stiffness is taken at its actual depth.
+- A drilled pile's side friction in clay follows the 2018 edition of the FHWA's drilled shaft manual: higher in soft clay, up to a quarter lower in stiff.
+
+### New
+
+- **Footings under a building's seismic evaluation** — StruTrix Studio's evaluation by ASCE 41-23 can read a design's footings from the same cloud job: a footing states the soil's stiffness and its expected bearing capacity, and a pile cap its expected capacities.
+- A clay's strength test and a silty sand, stated in PileTrix Studio, come with the pile model.
+
+In the Microsoft Store as version 1.2.15.0.
+
+## Version 1.212 (December 21, 2026)
+
+Pile caps designed to ACI 318-19, deep ones by strut and tie, drawn inside the cap.
+
+### New
+
+- **Pile caps designed to ACI 318-19** (Pro) — bottom and top bars, one-way shear, two-way shear about each pedestal and each pile or group of close piles, and the bars' development. The rules for piles, pedestals and ties under earthquake are applied, and a cap of an L or a T is designed too. [See a pile cap](https://www.foundatrix.com/#piles)
+- **Deep caps by strut and tie** (Pro) — by ACI 318-19 Chapter 23, the struts and ties drawn inside the cap, coloured by ratio, and printed in the report.
+- A cap states how far its piles enter it and how their bars end in it: straight, hooked or headed.
+- **A model holding Pro content saves to a file on your computer** with an active Pro subscription, with everything in it.
+
+### Results that change
+
+- Two-way shear of a footing is checked on the shortest critical section near a side, at a corner or across a narrow footing. Run a footing with a pedestal near its side again.
+
+### Improved
+
+- Edit Project… is the same whole form for a model in the cloud or a file on your computer, and a model's file keeps the client and the site.
+- A large model saves to the cloud with its progress shown, and the save can be cancelled.
+
+In the Microsoft Store as version 1.2.12.0. Pile caps need PileTrix Studio's subscription or trial as well.
+
 ## Version 1.193 (December 13, 2026)
 
 The whole program debugged and improved, worked examples in the cloud, model files from your AI assistant, notices that fade, and a view that frames your model closely.

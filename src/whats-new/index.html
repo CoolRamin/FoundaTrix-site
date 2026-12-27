@@ -65,10 +65,63 @@
     <div class="container">
       <div class="releases">
 
-        <article id="v1-193" class="release release--latest reveal" aria-labelledby="v1-193-title">
+        <article id="v1-215" class="release release--latest reveal" aria-labelledby="v1-215-title">
+          <div class="release__head">
+            <h2 id="v1-215-title">Version 1.215</h2>
+            <span class="badge badge--latest">Latest</span>
+            <span class="release__date">December 27, 2026</span>
+          </div>
+          <p class="release__summary">Pile caps on the corrected soil response of PileTrix Studio, and footings that StruTrix Studio's seismic evaluation can stand a building on.</p>
+
+          <h3>Results that change</h3>
+          <ul class="check-list">
+            <li><strong>A cap on piles in sand, in clay or in layered soil changes: run it again.</strong> Footings on soil are unchanged.</li>
+            <li>In sand, a pile's lateral resistance between about one and five diameters down had read up to a quarter too high; under cyclic loading, the coefficients now follow the published chart.</li>
+            <li>In a layered soil, the stress at a depth is the weight of the soil actually above it, and a sand's stiffness is taken at its actual depth.</li>
+            <li>A drilled pile's side friction in clay follows the 2018 edition of the FHWA's drilled shaft manual: higher in soft clay, up to a quarter lower in stiff.</li>
+          </ul>
+
+          <h3>New</h3>
+          <ul class="check-list">
+            <li><strong>Footings under a building's seismic evaluation</strong> &mdash; StruTrix Studio's evaluation by ASCE&nbsp;41-23 can read a design's footings from the same cloud job: a footing states the soil's stiffness and its expected bearing capacity, and a pile cap its expected capacities.</li>
+            <li>A clay's strength test and a silty sand, stated in PileTrix Studio, come with the pile model.</li>
+          </ul>
+
+          <p class="release__meta">In the Microsoft Store as version 1.2.15.0.</p>
+        </article>
+
+        <article id="v1-212" class="release reveal" aria-labelledby="v1-212-title">
+          <div class="release__head">
+            <h2 id="v1-212-title">Version 1.212</h2>
+            <span class="release__date">December 21, 2026</span>
+          </div>
+          <p class="release__summary">Pile caps designed to ACI&nbsp;318-19, deep ones by strut and tie, drawn inside the cap.</p>
+
+          <h3>New</h3>
+          <ul class="check-list">
+            <li><strong>Pile caps designed to ACI&nbsp;318-19</strong> <span class="badge badge--premium">Pro</span> &mdash; bottom and top bars, one-way shear, two-way shear about each pedestal and each pile or group of close piles, and the bars' development. The rules for piles, pedestals and ties under earthquake are applied, and a cap of an L or a T is designed too. <a href="/#piles">See a pile cap</a></li>
+            <li><strong>Deep caps by strut and tie</strong> <span class="badge badge--premium">Pro</span> &mdash; by ACI&nbsp;318-19 Chapter 23, the struts and ties drawn inside the cap, coloured by ratio, and printed in the report.</li>
+            <li>A cap states how far its piles enter it and how their bars end in it: straight, hooked or headed.</li>
+            <li><strong>A model holding Pro content saves to a file on your computer</strong> with an active Pro subscription, with everything in it.</li>
+          </ul>
+
+          <h3>Results that change</h3>
+          <ul class="check-list">
+            <li>Two-way shear of a footing is checked on the shortest critical section near a side, at a corner or across a narrow footing. Run a footing with a pedestal near its side again.</li>
+          </ul>
+
+          <h3>Improved</h3>
+          <ul class="check-list">
+            <li>Edit Project… is the same whole form for a model in the cloud or a file on your computer, and a model's file keeps the client and the site.</li>
+            <li>A large model saves to the cloud with its progress shown, and the save can be cancelled.</li>
+          </ul>
+
+          <p class="release__meta">In the Microsoft Store as version 1.2.12.0. Pile caps need PileTrix Studio's subscription or trial as well.</p>
+        </article>
+
+        <article id="v1-193" class="release reveal" aria-labelledby="v1-193-title">
           <div class="release__head">
             <h2 id="v1-193-title">Version 1.193</h2>
-            <span class="badge badge--latest">Latest</span>
             <span class="release__date">December 13, 2026</span>
           </div>
           <p class="release__summary">The whole program debugged and improved, worked examples in the cloud, model files from your AI assistant, notices that fade, and a view that frames your model closely.</p>
