@@ -27,7 +27,7 @@ Pile caps designed to ACI 318-19, deep ones by strut and tie, drawn inside the c
 
 ### New
 
-- **Pile caps designed to ACI 318-19** (Pro) — bottom and top bars, one-way shear, two-way shear about each pedestal and each pile or group of close piles, and the bars' development. The rules for piles, pedestals and ties under earthquake are applied, and a cap of an L or a T is designed too. [See a pile cap](https://www.foundatrix.com/#piles)
+- **Pile caps designed to ACI 318-19** (Pro) — bottom and top bars, one-way shear, two-way shear about each pedestal and each pile or group of close piles, and the bars' development. The rules for piles, pedestals and ties under earthquake are applied, and a cap of an L or a T is designed too. [See a pile cap](https://www.foundatrix.com/pro/#piles)
 - **Deep caps by strut and tie** (Pro) — by ACI 318-19 Chapter 23, the struts and ties drawn inside the cap, coloured by ratio, and printed in the report.
 - A cap states how far its piles enter it and how their bars end in it: straight, hooked or headed.
 - **A model holding Pro content saves to a file on your computer** with an active Pro subscription, with everything in it.
@@ -51,7 +51,7 @@ The whole program debugged and improved, worked examples in the cloud, model fil
 
 - **The whole program debugged and improved.** Results that change: an allowable-stress wind uplift combination of a vessel, exchanger or pipe support resists with six tenths of the dead load (PIP STC01015); a horizontal vessel's or exchanger's wind is never below 16 psf, and its wind across the unit is shared half to each pier; the overturning and sliding lamps judge each combination against its own required ratio; the report's cover says NOT OK wherever its lamp is red. The User's Manual lists every correction.
 - An octagonal footing loaded straight at a corner is no longer reported overturning, and the stability tables print "> 1000" where nothing overturns or slides.
-- **Steel design** (Premium) — an ASTM A500 Grade C round tube at 50 ksi, an A1085 tube at its nominal wall (AISC 360-22 Section B4.2), a pipe's tabulated radius of gyration, Section H1.2's increase of Cb in tension, and a torque left only by the analysis's round-off taken as none.
+- **Steel design** (Pro) — an ASTM A500 Grade C round tube at 50 ksi, an A1085 tube at its nominal wall (AISC 360-22 Section B4.2), a pipe's tabulated radius of gyration, Section H1.2's increase of Cb in tension, and a torque left only by the analysis's round-off taken as none.
 - **Worked examples** (free account) — the cloud browser's new Examples list holds worked examples for every signed-in engineer. Open a foundation model of one as your own copy, not linked to the example, and save it into one of your own jobs.
 - **File > Open Model File** — a model your AI assistant wrote to a file opens as a new model, not yet saved, checked and built as the cloud would build it, with a progress window and Cancel. It is the way to hand the program a model where the assistant's workspace cannot reach the cloud. A large footing can also travel between your computer and your assistant as a file. [About AI assistants](https://www.foundatrix.com/#assistant)
 - **Notices that fade** tell you what just happened, at the foot of the Studio: a save, a finished run and how its footings came out, results going out of date, a request from an AI assistant.
@@ -68,7 +68,7 @@ Footing loads read from a StruTrix Studio structure, a view that turns about you
 
 ### New
 
-- **File > Import > From StruTrix Studio** (Premium) — a StruTrix Studio structure saved in this model's cloud job gives the model its loads: its supports' reactions, read by load case or as its strength and allowable stress combinations, placing a footing at each support or loading the pedestals there. Its latest saved version is taken before every run. It needs your own StruTrix Studio subscription or trial as well. [How it works](https://www.foundatrix.com/#structure-link)
+- **File > Import > From StruTrix Studio** (Pro) — a StruTrix Studio structure saved in this model's cloud job gives the model its loads: its supports' reactions, read by load case or as its strength and allowable stress combinations, placing a footing at each support or loading the pedestals there. Its latest saved version is taken before every run. It needs your own StruTrix Studio subscription or trial as well. [How it works](https://www.foundatrix.com/pro/#structure-link)
 
 ### Improved
 
@@ -83,8 +83,8 @@ The calculation report free for everyone, a new ribbon, and dimensions in feet a
 
 ### New
 
-- **The calculation report, free for everyone** — with no account needed. Your firm's name, logo and the line under it on the report remain a premium feature. A foundation on piles is still reported with both programs' subscriptions.
-- **Member Detail** (Premium) — every steel check of a stand or rack member worked equation by equation, in a window and as a PDF, from the Steel pane.
+- **The calculation report, free for everyone** — with no account needed. Your firm's name, logo and the line under it on the report remain a Pro feature. A foundation on piles is still reported with both programs' subscriptions.
+- **Member Detail** (Pro) — every steel check of a stand or rack member worked equation by equation, in a window and as a PDF, from the Steel pane.
 
 ### Improved
 
@@ -135,9 +135,9 @@ Foundations on piles, with PileTrix Studio, and Run All.
 
 ### New
 
-- **Pile-supported foundations** (Premium) — a footing can now stand on piles. Copy pile models from the PileTrix Studio (then PileAxis) analyses in the same cloud job, place piles one at a time, as rows and columns or a ring, or in a table, and analyse the rigid cap on its piles under every load combination. Each pile is checked for compression, uplift, lateral soil resistance and section strength, with the results drawn on the model and printed in the report. It needs an active subscription or trial to PileTrix Studio as well as to FoundaTrix Studio. The cap's concrete is not designed in this version. [See it](https://www.foundatrix.com/#piles)
+- **Pile-supported foundations** (Pro) — a footing can now stand on piles. Copy pile models from the PileTrix Studio (then PileAxis) analyses in the same cloud job, place piles one at a time, as rows and columns or a ring, or in a table, and analyse the rigid cap on its piles under every load combination. Each pile is checked for compression, uplift, lateral soil resistance and section strength, with the results drawn on the model and printed in the report. It needs an active subscription or trial to PileTrix Studio as well as to FoundaTrix Studio. The cap's concrete is not designed in this version. [See it](https://www.foundatrix.com/pro/#piles)
 - **Run All** analyses and designs every footing at once.
-- **Equipment on no pedestals** (Premium) — a substation unit's or a pipe support's base plates can bear directly on the footing.
+- **Equipment on no pedestals** (Pro) — a substation unit's or a pipe support's base plates can bear directly on the footing.
 
 ### Improved
 
@@ -146,7 +146,7 @@ Foundations on piles, with PileTrix Studio, and Run All.
 - Results are marked out of date whenever the model changes, whatever changed it.
 - Each program now has its own trial, starting the first time you sign in to it.
 - An updated Revit add-in (1.0.1).
-- Includes the October 2026.NET security update.
+- Includes the October 2026 .NET security update.
 
 In the Microsoft Store as version 1.1.30.0.
 
@@ -160,11 +160,11 @@ The first release in the Microsoft Store.
 - **The whole site in 3D**, drawn with drafting precision (coordinates, object snaps, set-out grid lines, and move, copy, rotate, array, mirror and measure, each a single undo step), or typed into spreadsheet-style tables that stay in step with the model.
 - **Bearing pressure solved exactly** under a rigid base, a partly lifted base included, with overturning and sliding, on the ASCE 7-22 combinations, strength and allowable stress, seismic included.
 - **Concrete design to ACI 318-19**: one-way shear and flexure from a swept envelope, four mats sized and the bars picked, two-way shear, pedestal interaction on a full biaxial strength surface, strap footings, and cast-in anchor rods to Chapter 17.
-- **Wizards** for vertical vessels, horizontal vessels and heat exchangers, substation equipment and pipe supports, each decision recorded with the clause behind it (Premium)
-- **Steel stands and racks to AISC 360-22**, analysed as 3D frames by the direct analysis method, members by LRFD, base plates to AISC Design Guide 1 (Premium)
-- **The typeset calculation report**, every derivation printed symbolically and with your numbers substituted, then a premium feature and free for everyone since version 1.161
-- **Export to IFC 4.3 and to Revit** as native elements through the included Ramisoft Revit add-in (Premium)
-- **Cloud projects** with version history, a recycle bin and organization sharing, free with sign-in, and a connector for your AI assistant.
+- **Wizards** for vertical vessels, horizontal vessels and heat exchangers, substation equipment and pipe supports, each decision recorded with the clause behind it (Pro)
+- **Steel stands and racks to AISC 360-22**, analysed as 3D frames by the direct analysis method, members by LRFD, base plates to AISC Design Guide 1 (Pro)
+- **The typeset calculation report**, every derivation printed symbolically and with your numbers substituted, then a Pro feature and free for everyone since version 1.161
+- **Export to IFC 4.3 and to Revit** as native elements through the included Ramisoft Revit add-in (Pro)
+- **Cloud projects** with version history and a recycle bin, free with sign-in, sharing with your organization, and a connector for your AI assistant.
 - Imperial and metric units, light and dark themes, undo and redo that reach back past a save, and the complete User's Manual inside the program.
 
 In the Microsoft Store as version 1.1.21.0.

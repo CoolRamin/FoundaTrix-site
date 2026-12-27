@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Verification: results beside published examples | FoundaTrix Studio</title>
+<meta name="description" content="FoundaTrix Studio's results beside worked examples from the ASCE petrochemical guides, PIP practices, AISC Design Guide 1, the ACI Design Handbook and Bowles, with every difference shown and explained." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0a0f1c" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="FoundaTrix Studio" />
+<meta property="og:url" content="https://www.foundatrix.com/verification/" />
+<meta property="og:title" content="Verification of FoundaTrix Studio" />
+<meta property="og:description" content="Bearing, anchorage, base plate and equipment load results beside the published answers, with every difference shown." />
+<link rel="canonical" href="https://www.foundatrix.com/verification/" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="/styles.css" />
+<script src="/site.js" defer></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="container nav__inner">
+    <a class="brand" href="/" aria-label="FoundaTrix Studio home">
+      <img class="brand__mark" src="/images/foundatrix-mark.svg" alt="" width="34" height="34" />
+      <span class="brand__name">FoundaTrix <span>Studio</span></span>
+    </a>
+    <div class="nav__menu" id="site-menu">
+      <nav aria-label="Primary">
+        <ul class="nav__links">
+          <li><a href="/features/">Features</a></li>
+          <li><a href="/pro/">Pro</a></li>
+          <li><a href="/verification/" aria-current="page">Verification</a></li>
+          <li><a href="/pricing/">Pricing</a></li>
+          <li><a href="/whats-new/">What's new</a></li>
+          <li><a href="/support/">Support</a></li>
+        </ul>
+      </nav>
+      <div class="nav__actions">
+        <a class="icon-btn" href="https://github.com/CoolRamin/FoundaTrix-site" target="_blank" rel="noopener" aria-label="FoundaTrix Studio on GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+        </a>
+        <a class="btn btn--primary btn--sm" href="/#download">Download free</a>
+      </div>
+    </div>
+    <button class="icon-btn nav__toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">
+      <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero on-dark" aria-labelledby="page-title">
+    <div class="container">
+      <p class="eyebrow">Verification</p>
+      <h1 id="page-title">The numbers, beside the answers already published.</h1>
+      <p>Foundation software has to show its work. Here FoundaTrix Studio's results stand next to worked examples from the ASCE petrochemical guides, the PIP practices, AISC Design Guide 1, the ACI Design Handbook and a foundation textbook, measured on the code of version 1.215.</p>
+      <ul class="stat-strip" aria-label="How closely the results match the published answers">
+        <li class="stat reveal"><span class="stat__value">61 of 62</span><span class="stat__label">Published values met within 1%. The largest difference is 1.4%, where the source rounds its working.</span></li>
+        <li class="stat reveal"><span class="stat__value">1 in a billion</span><span class="stat__label">How closely a solved bearing pressure, summed back over the part of the base still bearing, gives the load it was solved for.</span></li>
+        <li class="stat reveal"><span class="stat__value">4,500+</span><span class="stat__label">Automated tests of the foundation engine and the frame analysis, steel design and load combinations behind it.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <nav class="subnav" aria-label="On this page">
+    <div class="container">
+      <ul>
+        <li><a href="#bearing">Bearing and caps</a></li>
+        <li><a href="#anchorage">Anchorage and base plates</a></li>
+        <li><a href="#loads">Equipment loads</a></li>
+        <li><a href="#differences">Where it differs</a></li>
+        <li><a href="#guards">How a wrong check is caught</a></li>
+        <li><a href="#standing">Where it stands</a></li>
+        <li><a href="#questions">Questions</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===================== Bearing ===================== -->
+  <section id="bearing" aria-labelledby="bearing-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Rigid bodies</p>
+        <h2 id="bearing-title">Bearing pressure, straps and pile caps.</h2>
+        <p>A strapped pair, a base that lifts under a load off both axes, and a cap on four piles. The first two are free to repeat in the program; the pile cap is a Pro feature.</p>
+      </div>
+      <div class="compare-wrap reveal">
+        <table class="compare compare--dense">
+          <thead>
+            <tr><th scope="col">Example</th><th scope="col">Quantity</th><th scope="col">Published</th><th scope="col">FoundaTrix Studio</th><th scope="col">Difference</th></tr>
+          </thead>
+          <tbody>
+            <tr class="group"><th colspan="5" scope="colgroup">Strapped footings: Bowles, <em>Foundation Analysis and Design</em>, 5th ed., Example 9-3</th></tr>
+            <tr><th scope="row">Exterior footing</th><td>Reaction, kN</td><td>1,103.6</td><td>1,103.7</td><td>0.0%</td></tr>
+            <tr><th scope="row">Interior footing</th><td>Reaction, kN</td><td>1,166.4</td><td>1,166.3</td><td>0.0%</td></tr>
+            <tr><th scope="row">Both footings</th><td>Bearing pressure, kPa</td><td>183.6</td><td>183.4</td><td>0.1%</td></tr>
+            <tr><th scope="row">Strap</th><td>Shear, kN</td><td>213.6</td><td>213.6</td><td>0.0%</td></tr>
+            <tr><th scope="row">Strap</th><td>Moment at the footing&rsquo;s edge, kN&middot;m</td><td>770</td><td>769.0</td><td>0.1%</td></tr>
+            <tr><th scope="row">Strap</th><td>Largest moment, kN&middot;m</td><td>828</td><td>826.8</td><td>0.1%</td></tr>
+            <tr class="group"><th colspan="5" scope="colgroup">Lifted base, load off both axes: PIP STE03360, Figure C</th></tr>
+            <tr><th scope="row">e<sub>1</sub>/a 0.279, e<sub>2</sub>/b 0.020<small>34% of the base lifted</small></th><td>Peak over average pressure</td><td>3.20</td><td>3.202</td><td>0.1%</td></tr>
+            <tr><th scope="row">e<sub>1</sub>/a 0.176, e<sub>2</sub>/b 0.015<small>3% of the base lifted</small></th><td>Peak over average pressure</td><td>2.15</td><td>2.152</td><td>0.1%</td></tr>
+            <tr><th scope="row">e<sub>1</sub>/a 0.120, e<sub>2</sub>/b 0.015<small>Full contact</small></th><td>Peak over average pressure</td><td>1.80</td><td>1.810</td><td>0.6%</td></tr>
+            <tr><th scope="row">e<sub>1</sub>/a 0.063, e<sub>2</sub>/b 0.018<small>Full contact</small></th><td>Peak over average pressure</td><td>1.50</td><td>1.486</td><td>0.9%</td></tr>
+            <tr class="group"><th colspan="5" scope="colgroup">Pile cap on four piles: ACI SP-17(97), Footings Example 4</th></tr>
+            <tr><th scope="row">Each pile</th><td>Reaction, kips</td><td>151</td><td>151.2</td><td>0.2%</td></tr>
+            <tr><th scope="row">Cap</th><td>Moment at the column&rsquo;s face, kip-ft</td><td>553</td><td>554.6</td><td>0.3%</td></tr>
+            <tr><th scope="row">Column</th><td>Critical section, in.<sup>2</sup></td><td>5,220</td><td>5,220</td><td>0.0%</td></tr>
+            <tr><th scope="row">Column</th><td>Two-way shear stress, psi</td><td>136</td><td>136.4</td><td>0.3%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="verify-note reveal">PIP's chart gives the shape of the pressure for a rectangular base of any size; the program solves the base itself, 8 ft by 5 ft 6 in., for the same eccentricities. The Handbook's pile cap is written to ACI 318-95, so its loads and stresses are compared here and its reinforcement is not.</p>
+    </div>
+  </section>
+
+  <!-- ===================== Anchorage ===================== -->
+  <section id="anchorage" class="alt-band" aria-labelledby="anchorage-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Steel meets concrete</p>
+        <h2 id="anchorage-title">Anchor rods and base plates.</h2>
+        <p>The rods of a tall vessel by ACI 318 Chapter 17, as the ASCE anchorage guide works them, and column base plates by AISC Design Guide 1.</p>
+      </div>
+      <div class="compare-wrap reveal">
+        <table class="compare compare--dense">
+          <thead>
+            <tr><th scope="col">Example</th><th scope="col">Quantity</th><th scope="col">Published</th><th scope="col">FoundaTrix Studio</th><th scope="col">Difference</th></tr>
+          </thead>
+          <tbody>
+            <tr class="group"><th colspan="5" scope="colgroup">Twelve rods in a 13.28 ft octagon: ASCE, <em>Anchorage Design for Petrochemical Facilities</em> (2022), Example 3</th></tr>
+            <tr><th scope="row">Rod group</th><td>Tension on a rod, kips</td><td>29.5</td><td>29.5</td><td>0.1%</td></tr>
+            <tr><th scope="row">Breakout</th><td>Effective embedment h&prime;<sub>ef</sub>, in.</td><td>12.86</td><td>12.86</td><td>0.0%</td></tr>
+            <tr><th scope="row">Breakout</th><td>Edge distance c<sub>a2</sub>, in.</td><td>19.29</td><td>19.29</td><td>0.0%</td></tr>
+            <tr><th scope="row">Breakout</th><td>Projected area A<sub>Nc</sub>, in.<sup>2</sup></td><td>1,026</td><td>1,026</td><td>0.0%</td></tr>
+            <tr><th scope="row">Breakout</th><td>Basic strength N<sub>b</sub>, kips</td><td>70</td><td>70.0</td><td>0.0%</td></tr>
+            <tr><th scope="row">Breakout</th><td>Edge factor &psi;<sub>ed,N</sub></td><td>0.819</td><td>0.819</td><td>0.1%</td></tr>
+            <tr><th scope="row">Breakout</th><td>Design strength &phi;N<sub>cb</sub>, kips</td><td>34.6</td><td>34.6</td><td>0.0%</td></tr>
+            <tr><th scope="row">Breakout</th><td>Demand over strength</td><td>0.85</td><td>0.854</td><td>0.5%</td></tr>
+            <tr><th scope="row">Steel</th><td>Design strength &phi;N<sub>sa</sub>, kips</td><td>61.3</td><td>61.3</td><td>0.1%</td></tr>
+            <tr><th scope="row">Pullout</th><td>Design strength &phi;N<sub>pn</sub>, kips</td><td>97.8</td><td>97.8</td><td>0.0%</td></tr>
+            <tr><th scope="row">Side-face blowout</th><td>Design strength &phi;N<sub>sb</sub>, kips</td><td>84.4</td><td>84.4</td><td>0.0%</td></tr>
+            <tr><th scope="row">Friction, wind</th><td>Design strength &phi;V<sub>f</sub>, kips</td><td>58.6</td><td>58.8</td><td>0.4%</td></tr>
+            <tr><th scope="row">Friction, earthquake</th><td>Design strength &phi;V<sub>f</sub>, kips</td><td>49.9</td><td>50.0</td><td>0.2%</td></tr>
+            <tr class="group"><th colspan="5" scope="colgroup">Column base plates: AISC Design Guide 1, 3rd ed.</th></tr>
+            <tr><th scope="row">Example 4.7-1<small>W12X96, 700 kips</small></th><td>Bearing strength &phi;P<sub>p</sub>, kips</td><td>729</td><td>729.3</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 4.7-1</th><td>Plate thickness needed, in.</td><td>1.36</td><td>1.361</td><td>0.1%</td></tr>
+            <tr><th scope="row">Example 4.7-3<small>W10X45, 70 kips of uplift</small></th><td>Plate thickness needed, in.</td><td>0.882</td><td>0.882</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 4.7-10<small>W12X96, low moment</small></th><td>Bearing stress, ksi</td><td>1.41</td><td>1.414</td><td>0.3%</td></tr>
+            <tr><th scope="row">Example 4.7-10</th><td>Plate thickness needed, in.</td><td>1.16</td><td>1.158</td><td>0.2%</td></tr>
+            <tr><th scope="row">Example 4.7-11<small>W12X96, large moment</small></th><td>Bearing length Y, in.</td><td>8.60</td><td>8.585</td><td>0.2%</td></tr>
+            <tr><th scope="row">Example 4.7-11</th><td>Tension in the rods, kips</td><td>42.0</td><td>41.4</td><td>1.4%</td></tr>
+            <tr><th scope="row">Example 4.7-11</th><td>Plate thickness needed, in.</td><td>1.92</td><td>1.918</td><td>0.1%</td></tr>
+            <tr><th scope="row">Example 4.7-14<small>W8X48, moment about both axes</small></th><td>Interaction, Eq. 4-69</td><td>0.988</td><td>0.982</td><td>0.6%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="verify-note reveal">The largest difference on this page, 1.4%, is the rod tension of Example 4.7-11: the Guide rounds a square root before it subtracts, and the program carries every digit. Tests also hold Examples 4.7-9, 4.7-12 and 4.7-13, and Example 3.3.2 of AISC Design Guide 10.</p>
+    </div>
+  </section>
+
+  <!-- ===================== Loads ===================== -->
+  <section id="loads" aria-labelledby="loads-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">What the wizards work out</p>
+        <h2 id="loads-title">Equipment loads.</h2>
+        <p>Thermal growth and friction, wind on pipes, short-circuit and earthquake forces, and the energy an existing vessel needs to overturn: the loads that come before any footing.</p>
+      </div>
+      <div class="compare-wrap reveal">
+        <table class="compare compare--dense">
+          <thead>
+            <tr><th scope="col">Example</th><th scope="col">Quantity</th><th scope="col">Published</th><th scope="col">FoundaTrix Studio</th><th scope="col">Difference</th></tr>
+          </thead>
+          <tbody>
+            <tr class="group"><th colspan="5" scope="colgroup">Exchanger on two piers: PIP STE03360, Examples 1 and 2</th></tr>
+            <tr><th scope="row">Example 1</th><td>Thermal growth, in.</td><td>0.452</td><td>0.452</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 1</th><td>Friction at the sliding pier, kips</td><td>22.2</td><td>22.2</td><td>0.1%</td></tr>
+            <tr><th scope="row">Example 1</th><td>Force to bend the pier, kips</td><td>73.8</td><td>73.9</td><td>0.1%</td></tr>
+            <tr><th scope="row">Example 1</th><td>Soil pressure, sliding pier, ksf</td><td>5.79</td><td>5.77</td><td>0.3%</td></tr>
+            <tr><th scope="row">Example 2</th><td>Thermal growth, in.</td><td>0.796</td><td>0.796</td><td>0.1%</td></tr>
+            <tr><th scope="row">Example 2</th><td>Moment, empty, kip-ft</td><td>36.8</td><td>36.8</td><td>0.1%</td></tr>
+            <tr><th scope="row">Example 2</th><td>Moment, operating, kip-ft</td><td>125.6</td><td>125.6</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 2</th><td>Moment, test, kip-ft</td><td>147.8</td><td>147.8</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 2</th><td>Force to bend the pier, kips</td><td>270.4</td><td>270.4</td><td>0.0%</td></tr>
+            <tr class="group"><th colspan="5" scope="colgroup">Wind on a pipe rack: ASCE, <em>Wind Load Design for Petrochemical and Other Industrial Facilities</em> (2020), Example 6.2.1</th></tr>
+            <tr><th scope="row">48 in. line, 20 ft bank</th><td>Force, lb/ft</td><td>160.4</td><td>160.4</td><td>0.0%</td></tr>
+            <tr><th scope="row">12 in. line, 20 ft bank</th><td>Force, lb/ft</td><td>80.2</td><td>80.2</td><td>0.0%</td></tr>
+            <tr><th scope="row">24 in. line, 5.5 ft bank</th><td>Force, lb/ft</td><td>68.2</td><td>68.2</td><td>0.0%</td></tr>
+            <tr><th scope="row">12 in. line, 4.5 ft bank</th><td>Force, lb/ft</td><td>38.8</td><td>38.8</td><td>0.1%</td></tr>
+            <tr><th scope="row">36 in. line, 20 ft bank</th><td>Force, lb/ft</td><td>133.7</td><td>133.7</td><td>0.0%</td></tr>
+            <tr><th scope="row">Cable tray</th><td>Force, lb/ft</td><td>191.0</td><td>191.0</td><td>0.0%</td></tr>
+            <tr class="group"><th colspan="5" scope="colgroup">Substation bus support: ASCE MOP 113, Appendix A</th></tr>
+            <tr><th scope="row">Short circuit</th><td>Basic force, lb/ft</td><td>12.47</td><td>12.47</td><td>0.0%</td></tr>
+            <tr><th scope="row">Short circuit</th><td>Force with the decrement factor, lb/ft</td><td>9.51</td><td>9.51</td><td>0.1%</td></tr>
+            <tr><th scope="row">Short circuit</th><td>Force on the insulator, lb</td><td>297.34</td><td>297.34</td><td>0.0%</td></tr>
+            <tr><th scope="row">Earthquake</th><td>Force on the insulator, lb</td><td>209.25</td><td>209.25</td><td>0.0%</td></tr>
+            <tr><th scope="row">Earthquake</th><td>Force on the bus, lb</td><td>121.96</td><td>121.95</td><td>0.0%</td></tr>
+            <tr><th scope="row">Earthquake</th><td>Vertical coefficient</td><td>0.42</td><td>0.4185</td><td>0.4%</td></tr>
+            <tr class="group"><th colspan="5" scope="colgroup">Vessel in an earthquake: ASCE, <em>Seismic Evaluation and Design of Petrochemical and Other Industrial Facilities</em></th></tr>
+            <tr><th scope="row">Vessel period</th><td>Period, s</td><td>0.898</td><td>0.898</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 4D<small>Energy balance</small></th><td>Lift of the centre of mass, ft</td><td>1.18</td><td>1.18</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 4D</th><td>Potential energy, kip-ft</td><td>895.22</td><td>895.16</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 4D</th><td>Kinetic energy, kip-ft</td><td>99.01</td><td>99.05</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 4D</th><td>Factor of safety</td><td>9.04</td><td>9.04</td><td>0.0%</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Differences ===================== -->
+  <section id="differences" class="alt-band" aria-labelledby="differences-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Said plainly</p>
+        <h2 id="differences-title">Where the program does not follow the example.</h2>
+        <p>A published example is a check, not an authority over the code or the geometry. These are the places where the two part, and why.</p>
+      </div>
+      <div class="card-grid">
+        <div class="card reveal"><h3>Both ends of an exchanger</h3><p>PIP STE03360&rsquo;s Example 1 checks operating plus thermal load at the sliding end only. At the anchored end the example&rsquo;s own footing goes over its allowable pressure, so the program, which checks both, proposes a larger one.</p></div>
+        <div class="card reveal"><h3>Punching at a pile</h3><p>The ACI Handbook&rsquo;s pile cap takes half of a 12 in. pile as 8 in. where 6 in. is meant, and so prints 76 psi. The program works 80 psi.</p></div>
+        <div class="card reveal"><h3>A breaker&rsquo;s overturning</h3><p>ASCE MOP 161&rsquo;s breaker slab prints a ratio of 2.1. The program measures overturning from the plan centroid out to the edge, for any outline, and gives 2.0.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Guards ===================== -->
+  <section id="guards" aria-labelledby="guards-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Automated tests</p>
+        <h2 id="guards-title">How a wrong check is caught.</h2>
+        <p>Published examples cover particular cases. These rules apply across the program, and a build that breaks one fails its tests.</p>
+      </div>
+      <div class="card-grid">
+        <div class="card reveal"><h3>Every solution returns its load</h3><p>The bearing pressure is summed back over the part of the base still bearing and must give the load it was solved for, within a billionth of its size.</p></div>
+        <div class="card reveal"><h3>Every check names its clause</h3><p>Tests go through the rows of the footing, strap, containment pit, anchor rod and steel designs and fail on one that does not say which provision it comes from.</p></div>
+        <div class="card reveal"><h3>Every line of steel working is evaluated</h3><p>Each line of a steel member&rsquo;s working that shows numbers is computed again from its own inputs, and must give that step&rsquo;s result.</p></div>
+        <div class="card reveal"><h3>One core or all of them</h3><p>An analysis spread over every processor core must give the same results as one run on a single core, to the last bit.</p></div>
+        <div class="card reveal"><h3>Second-order analysis on benchmarks</h3><p>The frame analysis behind the steel stands is held to the two benchmark problems of the AISC 360-22 Commentary, and meets them within 0.37%.</p></div>
+        <div class="card reveal"><h3>More than 4,500 automated tests</h3><p>Of the foundation engine and its models, and of the frame analysis, steel design and load combinations it shares with StruTrix Studio.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Standing ===================== -->
+  <section id="standing" class="alt-band" aria-labelledby="standing-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Plainly</p>
+        <h2 id="standing-title">What foundation software has to do, and where FoundaTrix Studio stands.</h2>
+        <p>What it does today, what is a Pro feature, and what it does not do. The <a href="/features/#limits">features page</a> lists every limit.</p>
+      </div>
+      <div class="compare-wrap reveal">
+        <table class="compare compare--text">
+          <thead>
+            <tr><th scope="col">Requirement</th><th scope="col">Status</th><th scope="col">What the program does</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Bearing under any outline</th><td><span class="badge badge--free">Free</span></td><td>Rectangles, circles, octagons and irregular polygons with any number of pedestals, full or partial contact, on every allowable-stress combination, with overturning and sliding.</td></tr>
+            <tr><th scope="row">Concrete design</th><td><span class="badge badge--free">Free</span></td><td>ACI 318-19: footings and mats, pedestals plain and reinforced, strap beams, and cast-in anchor rods to Chapter 17, each row citing its clause. Post-installed anchors are not designed.</td></tr>
+            <tr><th scope="row">Load combinations</th><td><span class="badge badge--free">Free</span></td><td>ASCE 7-22 strength and allowable-stress combinations, seismic included, or your own. The flood and ice combinations are not generated.</td></tr>
+            <tr><th scope="row">Loads worked out for you</th><td><span class="badge badge--premium">Pro</span></td><td>By four wizards: vertical vessels, horizontal vessels and exchangers, substation equipment, and pipe supports and racks. For a footing you draw, you enter the wind and earthquake loads.</td></tr>
+            <tr><th scope="row">Steel above the foundation</th><td><span class="badge badge--premium">Pro</span></td><td>Substation stands, T-supports and pipe racks to AISC 360-22 by LRFD, with their base plates and column welds. Other steel connections and the seismic detailing of AISC 341 are not designed.</td></tr>
+            <tr><th scope="row">Foundations on piles</th><td><span class="badge badge--premium">Pro</span></td><td>Rigid caps on PileTrix Studio&rsquo;s pile analyses, by sections or by strut and tie, with PileTrix Studio&rsquo;s Pro too. No batter piles, and no soil contact under the cap.</td></tr>
+            <tr><th scope="row">Settlement and soil capacity</th><td><span class="badge badge--plain">Not offered</span></td><td>The allowable bearing pressure is your geotechnical engineer&rsquo;s. Settlement, bearing capacity from soil strength, and flexible mats on springs are not calculated.</td></tr>
+            <tr><th scope="row">Traceable calculations</th><td><span class="badge badge--free">Free</span></td><td>A typeset PDF prints each derivation symbolically and then with your numbers, beside its clause. Free, and it adds no watermark.</td></tr>
+            <tr><th scope="row">BIM exchange</th><td><span class="badge badge--premium">Pro</span></td><td>Export to IFC 4.3, and to Revit 2025, 2026 and 2027 as native elements through the Ramisoft add-in.</td></tr>
+            <tr><th scope="row">Other countries&rsquo; codes</th><td><span class="badge badge--plain">Not offered</span></td><td>The design follows United States standards. Eurocode, AS/NZS and other national codes are not offered.</td></tr>
+            <tr><th scope="row">Record of use</th><td><span class="badge badge--plain">New</span></td><td>In the Microsoft Store since October 2026, so it does not yet have a long record of use. That is why its evidence is published here.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Questions ===================== -->
+  <section id="questions" aria-labelledby="questions-title">
+    <div class="container">
+      <div class="section-head section-head--center reveal">
+        <p class="eyebrow">Questions</p>
+        <h2 id="questions-title">Is it ready for real work?</h2>
+      </div>
+      <div class="faq">
+        <details class="reveal" open>
+          <summary>Can FoundaTrix Studio be used for real foundation design?</summary>
+          <div><p>Yes, within its scope. It is professional software for practising engineers: foundations stiff enough to act as rigid bodies, on soil whose allowable bearing pressure you state, or on piles with Pro. As with any program, the engineer stays responsible for the model, the loads and the results.</p></div>
+        </details>
+        <details class="reveal">
+          <summary>Who worked the examples?</summary>
+          <div><p>Their publishers did: ASCE, Process Industry Practices, AISC, ACI, and Joseph E. Bowles in <em>Foundation Analysis and Design</em>. The comparisons are ours. None of those publishers has reviewed or endorsed the program.</p></div>
+        </details>
+        <details class="reveal">
+          <summary>Why are the two numbers not always identical?</summary>
+          <div><p>A worked example rounds as it goes, or reads a chart, where the program carries every digit. The published value is printed here as the source prints it.</p></div>
+        </details>
+        <details class="reveal">
+          <summary>Can I repeat a comparison myself?</summary>
+          <div><p>Yes, and it is the best test there is. The analysis, the concrete design, the anchor rods and the calculation report are free, with no account. The wizards, the steel design and the pile caps are Pro features, open for 30 days from your first sign-in.</p></div>
+        </details>
+        <details class="reveal">
+          <summary>Is it a student or educational program?</summary>
+          <div><p>No. It is the same professional program in every plan. The free part has no limit on model size or time and adds no watermark to the report, and nothing restricts commercial use.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section--tight" aria-label="Engineering responsibility">
+    <div class="container">
+      <div class="callout reveal" role="note">
+        <svg class="callout__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 2.5 18a2 2 0 0 0 1.7 3h15.6a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>
+        <div>
+          <h3>Whose comparisons these are</h3>
+          <p>These comparisons are RamisoftSolutions' own. A published example checks the program on that example, and does not establish that a model represents a foundation: results must be reviewed by a licensed engineer before they are relied on in a stamped submittal. See the <a href="/terms/">terms of use</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="closing-title">
+    <div class="container closing reveal">
+      <h2 id="closing-title">Run a foundation you already know the answer to.</h2>
+      <p>Download FoundaTrix Studio free from the Microsoft Store, with no account, and check it against a case you trust.</p>
+      <div class="cta-row">
+        <a class="btn btn--primary btn--lg" href="/#download">Download free</a>
+        <a class="btn btn--ghost btn--lg" href="/features/">See the features</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="/" aria-label="FoundaTrix Studio home">
+          <img class="brand__mark" src="/images/foundatrix-mark.svg" alt="" width="34" height="34" />
+          <span class="brand__name">FoundaTrix <span>Studio</span></span>
+        </a>
+        <p>Analysis and design of rigid foundations of any shape, for Windows. A <a class="company-link" href="https://www.ramisoftsolutions.com/" target="_blank" rel="noopener">RamisoftSolutions</a> product.</p>
+        <p class="sibling">Also from RamisoftSolutions: <a href="https://www.piletrix.com/" target="_blank" rel="noopener">PileTrix Studio</a>, lateral and axial pile analysis, and <a href="https://www.strutrix.com/" target="_blank" rel="noopener">StruTrix Studio</a>, structural analysis and steel design of three-dimensional frames. One account signs in to all three.</p>
+      </div>
+      <div class="footer__col">
+        <h2>Product</h2>
+        <ul>
+          <li><a href="/features/">Features</a></li>
+          <li><a href="/pro/">Pro</a></li>
+          <li><a href="/verification/">Verification</a></li>
+          <li><a href="/pricing/">Pricing</a></li>
+          <li><a href="/whats-new/">What's new</a></li>
+          <li><a href="/#download">Download</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2>Support</h2>
+        <ul>
+          <li><a href="/support/">Help and contact</a></li>
+          <li><a href="https://github.com/CoolRamin/FoundaTrix-site/issues/new?template=bug_report.yml" target="_blank" rel="noopener">Report a bug</a></li>
+          <li><a href="https://github.com/CoolRamin/FoundaTrix-site/issues/new?template=feature_request.yml" target="_blank" rel="noopener">Request a feature</a></li>
+          <li><a href="mailto:admin@ramisoftsolutions.com">Email us</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="/privacy/">Privacy policy</a></li>
+          <li><a href="/terms/">Terms of use</a></li>
+          <li><a href="/terms/#refunds">Refund policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; 2026 <a class="company-link" href="https://www.ramisoftsolutions.com/" target="_blank" rel="noopener">RamisoftSolutions</a> &middot; Built and maintained in California, United States</span>
+      <div class="footer__social">
+        <a class="icon-btn" href="https://github.com/CoolRamin/FoundaTrix-site" target="_blank" rel="noopener" aria-label="FoundaTrix Studio on GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+        </a>
+        <a class="icon-btn" href="https://www.linkedin.com/company/ramisoftsolutions/" target="_blank" rel="noopener" aria-label="RamisoftSolutions on LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zm1.78 13.02H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="scrollTopBtn" class="scroll-top" type="button" aria-label="Back to top" title="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="M6 11l6-6 6 6"/></svg>
+</button>
+
+</body>
+</html>

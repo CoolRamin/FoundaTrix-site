@@ -31,7 +31,8 @@
       <nav aria-label="Primary">
         <ul class="nav__links">
           <li><a href="/features/" aria-current="page">Features</a></li>
-          <li><a href="/#pro">Pro</a></li>
+          <li><a href="/pro/">Pro</a></li>
+          <li><a href="/verification/">Verification</a></li>
           <li><a href="/pricing/">Pricing</a></li>
           <li><a href="/whats-new/">What's new</a></li>
           <li><a href="/support/">Support</a></li>
@@ -57,10 +58,10 @@
     <div class="container">
       <p class="eyebrow">Features</p>
       <h1 id="page-title">The engineering, in detail.</h1>
-      <p>What FoundaTrix Studio computes for every rigid foundation, the standards it follows, and where it stops. Every check names the provision it comes from, and the built-in manual explains each method so you can verify it yourself.</p>
+      <p>What FoundaTrix Studio computes for every rigid foundation, the standards it follows, and where it stops. Every check names the provision it comes from, and the built-in manual explains each method.</p>
       <div class="cta-row">
         <a class="btn btn--primary" href="/#download">Download free</a>
-        <a class="btn btn--secondary" href="/pricing/">Compare plans</a>
+        <a class="btn btn--secondary" href="/verification/">See the verification</a>
       </div>
     </div>
   </section>
@@ -74,29 +75,24 @@
         <li><a href="#anchors">Anchors</a></li>
         <li><a href="#studio">Studio</a></li>
         <li><a href="#data">Tables</a></li>
-        <li><a href="#wizards">Wizards</a></li>
-        <li><a href="#steel">Steel</a></li>
-        <li><a href="#piles">Piles</a></li>
-        <li><a href="#structure-link">StruTrix loads</a></li>
         <li><a href="#report">Report</a></li>
-        <li><a href="#bim">IFC &amp; Revit</a></li>
         <li><a href="#cloud">Cloud</a></li>
         <li><a href="#assistant">Assistant</a></li>
+        <li><a href="#pro">Pro</a></li>
         <li><a href="#limits">Limits</a></li>
         <li><a href="#references">References</a></li>
       </ul>
     </div>
   </nav>
-
   <!-- ===================== Foundation types ===================== -->
   <section id="types" class="alt-band" aria-labelledby="types-title">
     <div class="container">
       <div class="section-head reveal">
-        <p class="eyebrow">Foundation types &middot; Free</p>
+        <p class="eyebrow">Foundation types</p>
         <h2 id="types-title">One method for every rigid foundation.</h2>
         <p>A spread footing is the simplest case of what the program does, not the limit of it. Any foundation that acts as a rigid body, of any outline and carrying any number of pedestals, takes the same exact path through the analysis and the design.</p>
       </div>
-      <ul class="types">
+      <ul class="types types--3">
         <li class="type-card reveal">
           <div class="type-card__art"><img src="/images/types/type-spread.svg" width="260" height="170" alt="" loading="lazy" /></div>
           <h3>Spread footings</h3>
@@ -124,8 +120,8 @@
         </li>
         <li class="type-card reveal">
           <div class="type-card__art"><img src="/images/types/type-pilecap.svg" width="260" height="170" alt="" loading="lazy" /></div>
-          <h3>Pile caps <span class="badge badge--premium">New</span></h3>
-          <p>A rigid cap of any outline on piles in any pattern, each pile its own PileTrix Studio analysis, and the cap designed to ACI&nbsp;318-19. <a href="#piles">More below.</a></p>
+          <h3>Pile caps <span class="badge badge--premium">Pro</span></h3>
+          <p>A rigid cap of any outline on piles in any pattern, each pile its own PileTrix Studio analysis, and the cap designed to ACI&nbsp;318-19. <a href="/pro/#piles">See foundations on piles.</a></p>
         </li>
       </ul>
       <p class="types-note reveal">
@@ -139,7 +135,7 @@
   <section id="analysis" aria-labelledby="analysis-title">
     <div class="container">
       <div class="section-head reveal">
-        <p class="eyebrow">Analysis &middot; Free</p>
+        <p class="eyebrow">Analysis</p>
         <h2 id="analysis-title">Bearing, overturning and sliding, for any outline.</h2>
         <p>Every foundation, from a single footing to a mat, is analysed on its own soil under every load combination. The foundation is rigid and the soil cannot pull: where a linear distribution would go into tension, the base lifts and the program finds the part still bearing.</p>
       </div>
@@ -185,8 +181,8 @@
     <div class="container">
       <div class="feature-row reveal">
         <div class="feature-row__text">
-          <p class="eyebrow">Concrete design &middot; Free</p>
-          <h3 id="concrete-title">ACI 318-19, worked over every strength combination.</h3>
+          <p class="eyebrow">Concrete design</p>
+          <h2 id="concrete-title">ACI 318-19, worked over every strength combination.</h2>
           <p>The design runs in the same pass as the analysis. The strength cases design the concrete; the allowable-stress cases judge the soil. Every row of the design says which clause it checks.</p>
           <ul class="check-list">
             <li><strong>Footings and mats:</strong> two-way shear on a critical section at d/2 from each pedestal, merged where sections overlap and trimmed at an edge, with the transferred moment's eccentric shear</li>
@@ -210,7 +206,7 @@
   <section id="anchors" aria-labelledby="anchors-title">
     <div class="container">
       <div class="section-head reveal">
-        <p class="eyebrow">Anchor rods &middot; Free</p>
+        <p class="eyebrow">Anchor rods</p>
         <h2 id="anchors-title">Cast-in anchorage to ACI 318-19 Chapter 17.</h2>
         <p>Two bodies of work sit under one heading and both bind: the dimensions that keep the concrete from splitting, and the strength of every failure mode the chapter gives an equation for.</p>
       </div>
@@ -246,13 +242,13 @@
     <div class="container">
       <div class="feature-row feature-row--flip reveal">
         <div class="feature-row__text">
-          <p class="eyebrow">The Studio &middot; Free</p>
-          <h3 id="studio-title">A 3D modelling environment that works like drafting.</h3>
+          <p class="eyebrow">The Studio</p>
+          <h2 id="studio-title">A 3D modelling environment that works like drafting.</h2>
           <p>A project is a three-dimensional model of a site: footings at positions on the site, each with its pedestals and loads, over one soil and one set of materials. Commands are clicked on the ribbon or typed, and answered with a click or a value.</p>
           <ul class="check-list">
             <li>Absolute, relative and polar coordinates; snaps to ends, midpoints, centres, intersections, perpendiculars and the grid; ortho, polar tracking and axis locks; set-out grid lines</li>
             <li>FOOTING, PEDESTAL, LOAD, MOVE, COPY, ROTATE, ARRAY, MIRROR, MEASURE and ERASE, each one undo step</li>
-            <li>Hide, isolate and unhide; named views; pictures of the view with labels and dimensions</li>
+            <li>Hide, isolate and unhide; standard views; pictures of the view with labels and dimensions</li>
             <li>Model Explorer, Properties and Command Line in panes you can dock, float, pin or move</li>
             <li>Zoom Extents and the standard views frame the model as closely as the window allows; Zoom Window is a rectangle drawn on the screen</li>
             <li>Notices at the foot of the Studio that say what just happened, a save, a finished run or results out of date, and fade on their own</li>
@@ -262,7 +258,7 @@
         </div>
         <figure class="shot">
           <div class="shot__frame">
-            <div class="shot__bar"><img src="/favicon.svg" alt="" width="16" height="16" /><span class="shot__title">FoundaTrix Studio &mdash; Sample Project</span><span class="shot__controls" aria-hidden="true"><span class="min"></span><span class="max"></span><span class="close"></span></span></div>
+            <div class="shot__bar"><img src="/favicon.svg" alt="" width="16" height="16" /><span class="shot__title">Area 200 Foundations &mdash; FoundaTrix Studio</span><span class="shot__controls" aria-hidden="true"><span class="min"></span><span class="max"></span><span class="close"></span></span></div>
             <div class="shot__body"><img src="/images/screens/studio-overview.webp" width="1600" height="970" loading="lazy" alt="The FoundaTrix Studio workspace on a sample process area: two vertical vessels, two heat exchangers, a four-bent pipe rack, an L-shaped combined footing and an octagonal footing, the bearing pressure seen through the concrete with each footing's verdict, the rack's steel coloured by utilisation, the Model Explorer on the left and the Properties pane on the right." /></div>
           </div>
         </figure>
@@ -274,7 +270,7 @@
   <section id="data" aria-labelledby="data-title">
     <div class="container">
       <div class="section-head reveal">
-        <p class="eyebrow">Tables &amp; data &middot; Free</p>
+        <p class="eyebrow">Tables &amp; data</p>
         <h2 id="data-title">Your data, in the formats you already use.</h2>
       </div>
       <div class="card-grid card-grid--4">
@@ -298,277 +294,14 @@
     </div>
   </section>
 
-  <!-- ===================== Wizards ===================== -->
-  <section id="wizards" class="premium-band on-dark" aria-labelledby="wizards-title">
-    <div class="container">
-      <div class="section-head reveal">
-        <p class="eyebrow eyebrow--premium">Wizards &middot; Pro</p>
-        <h2 id="wizards-title">Five families of equipment, <span class="grad">each to its governing practice.</span></h2>
-        <p>A wizard asks about the equipment and its site, checks every answer as you type, and builds the complete foundation once, when you say Build: loads, combinations, trial sizes and anchorage, with each decision recorded beside its clause.</p>
-      </div>
-      <div class="premium-showcase reveal">
-        <figure class="shot">
-          <div class="shot__frame">
-            <div class="shot__bar"><img src="/favicon.svg" alt="" width="16" height="16" /><span class="shot__title">Vertical Vessel Wizard &mdash; Wind</span><span class="shot__controls" aria-hidden="true"><span class="min"></span><span class="max"></span><span class="close"></span></span></div>
-            <div class="shot__body"><img src="/images/screens/wizard.webp" width="1484" height="961" loading="lazy" alt="The vertical vessel wizard on its anchorage page: the steps on the left, the anchor rod questions, a dimensioned plan of the octagonal pedestal with its bolt circle, and a section through one rod with its nut, washer, sleeve and embedment." /></div>
-          </div>
-        </figure>
-        <div>
-          <h3>Petrochemical foundations follow the ASCE guides.</h3>
-          <p>For vessels, exchangers and pipe supports, the three ASCE petrochemical guides for wind, seismic and anchorage govern together with ASCE 7-22, and the PIP practices supplement them where the guides are silent. Substation equipment follows ASCE MOP 113 and the IEEE standards instead.</p>
-          <ul class="check-list check-list--premium">
-            <li>Each wizard lists every decision it made, with its clause, before it builds anything</li>
-            <li>What it builds is an ordinary foundation, open to every edit, analysis and design</li>
-            <li>A size you state is built as stated; a conflict is said, never silently resized</li>
-          </ul>
-        </div>
-      </div>
-      <div class="premium-grid">
-        <article class="premium-card reveal"><div class="premium-card__body">
-          <span class="badge badge--premium">Vertical vessels</span>
-          <h3>Towers, drums and reactors</h3>
-          <ul class="check-list check-list--premium check-list--sm">
-            <li>Uniform or stepped shells, skirts, and where the contents sit</li>
-            <li>Nozzles with their loads carried to the base; pipes, platforms and insulation</li>
-            <li>The period over the skirt and shell; the test weight's ceiling</li>
-            <li>Octagonal foundations checked on their diagonal; pedestal ties around the rods</li>
-            <li>Energy-balance stability for existing facilities</li>
-          </ul>
-          <p class="refs-inline">PIP STE03350 &middot; ASCE 7-22 &middot; ASCE wind, seismic and anchorage guides</p>
-        </div></article>
-        <article class="premium-card reveal"><div class="premium-card__body">
-          <span class="badge badge--premium">Horizontal vessels &amp; exchangers</span>
-          <h3>Units and stacked pairs on two saddles</h3>
-          <ul class="check-list check-list--premium check-list--sm">
-            <li>Shell-and-tube exchangers and horizontal vessels, single or stacked</li>
-            <li>Thermal forces at the sliding saddle and bundle pull</li>
-            <li>Weights from the practice's figures when none is stated</li>
-            <li>Anchor rods in a row, designed to Chapter 17</li>
-            <li>Two spread footings, one combined slab, or a strap</li>
-          </ul>
-          <p class="refs-inline">PIP STE03360 &middot; ASCE 7-22 &middot; ASCE petrochemical guides</p>
-        </div></article>
-        <article class="premium-card reveal"><div class="premium-card__body">
-          <span class="badge badge--premium">Substation equipment</span>
-          <h3>Transformers, breakers, switches, bus supports</h3>
-          <ul class="check-list check-list--premium check-list--sm">
-            <li>A structure and the equipment types placed on it, defined once and reused</li>
-            <li>Every insulator and bushing checked for gravity, wind, fault and earthquake, tilted ones included</li>
-            <li>Transformer oil containment pits, three ways, with plinths</li>
-            <li>The stand analysed as a frame for its foundation's reactions</li>
-            <li>Base plates on pedestals, or straight on the footing with no pedestals at all</li>
-          </ul>
-          <p class="refs-inline">ASCE MOP 113 &middot; MOP 161 &middot; IEEE 693, 605, 980 &middot; ASCE 7-22</p>
-        </div></article>
-        <article class="premium-card reveal"><div class="premium-card__body">
-          <span class="badge badge--premium">Pipe supports &amp; racks</span>
-          <h3>T-supports and pipe rack bents</h3>
-          <ul class="check-list check-list--premium check-list--sm">
-            <li>Pipes, conduits, cable trays and walkways, with friction and anchor forces</li>
-            <li>Reactions from your piping stress analysis, case by case</li>
-            <li>Wind on banks of lines; snow, ice, walkway live load and thermal effects</li>
-            <li>Several bents from one, each with its own footing</li>
-          </ul>
-          <p class="refs-inline">PIP STC01015 &middot; ASCE 7-22 &middot; ASCE petrochemical guides</p>
-        </div></article>
-        <article class="premium-card reveal"><div class="premium-card__body">
-          <span class="badge badge--premium">Every wizard</span>
-          <h3>Loads you can see</h3>
-          <ul class="check-list check-list--premium check-list--sm">
-            <li>Any load set drawn on the model, force for force as the analysis receives it</li>
-            <li>The drawing follows your cursor through the questions</li>
-            <li>Notes carried to the report and the command line</li>
-          </ul>
-        </div></article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== Steel ===================== -->
-  <section id="steel" aria-labelledby="steel-title">
-    <div class="container">
-      <div class="feature-row reveal">
-        <div class="feature-row__text">
-          <p class="eyebrow eyebrow--premium">Steel design &middot; Pro</p>
-          <h3 id="steel-title">AISC 360-22 by the direct analysis method.</h3>
-          <p>Substation stands, T-supports and pipe racks are analysed whole, second order, under every strength combination, then each member is checked by LRFD at every station along it.</p>
-          <ul class="check-list check-list--premium">
-            <li>P-&Delta; and P-&delta; with the specification's stiffness reductions and notional loads; tension-only bracing; instability reported, never hidden</li>
-            <li>Members to Chapters D to H by family, including torsion of open sections; C<sub>b</sub> worked from the structure</li>
-            <li>Hollow sections: A500 Grade C round tubes at 50&nbsp;ksi, A1085 tubes at their nominal wall (Section B4.2), pipes at their tabulated radius of gyration</li>
-            <li>Base plates to AISC Design Guide 1, third edition, with Design Guide 10 for rods beyond the column</li>
-            <li>The column's fillet weld to Section J2.4; deflections to the governing practice</li>
-            <li>Name a group such as W12 and get the lightest section that passes, from the AISC shapes database</li>
-            <li>The model coloured along each member by utilisation, for the envelope or one combination</li>
-          </ul>
-        </div>
-        <figure class="shot">
-          <div class="shot__frame">
-            <div class="shot__bar"><img src="/favicon.svg" alt="" width="16" height="16" /><span class="shot__title">Studio &middot; Steel</span><span class="shot__controls" aria-hidden="true"><span class="min"></span><span class="max"></span><span class="close"></span></span></div>
-            <div class="shot__body"><img src="/images/screens/steel-design.webp" width="895" height="566" loading="lazy" alt="A four-bent pipe rack with its columns, beams, struts and braces coloured along their length by AISC 360-22 utilisation under one combination, the rest of the site shown faintly around it." /></div>
-          </div>
-        </figure>
-      </div>
-
-      <div id="deformed" class="deformed reveal">
-        <div class="section-head">
-          <p class="eyebrow eyebrow--premium">Deformed shape &middot; New</p>
-          <h3>Watch the frame sway, combination by combination.</h3>
-          <p>Run works the shape each substation stand, T-support and pipe rack takes under every allowable-stress combination of its practice: the service-level loads on a first-order analysis at full stiffness, which is the basis its deflections are read on. It needs no steel design, so a structure is drawn on its shape before it has been designed.</p>
-          <ul class="check-list check-list--premium">
-            <li>Every member and brace diagonal moves, bending at every station along it; a slack tension-only diagonal stays straight between its moving ends</li>
-            <li>Choose the combination from a list that gives each one's largest movement, or step through them with the arrows</li>
-            <li>Magnified as the settings say, twenty times to begin with, and named in a legend of its own</li>
-            <li>Shown alone or with the steel's utilisation colours; marked out of date the moment the model changes</li>
-          </ul>
-        </div>
-        <figure class="shot">
-          <div class="shot__frame">
-            <div class="shot__bar"><img src="/favicon.svg" alt="" width="16" height="16" /><span class="shot__title">Pipe rack &middot; deformed &times;30</span><span class="shot__controls" aria-hidden="true"><span class="min"></span><span class="max"></span><span class="close"></span></span></div>
-            <div class="shot__body"><img src="/images/screens/deformed-rack-tiers.webp" width="1500" height="680" loading="lazy" alt="A three-tier pipe rack of six bents on its deformed shape under a wind combination, magnified thirty times, every member coloured along its length by its steel utilisation." /></div>
-          </div>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== Piles ===================== -->
-  <section id="piles" class="premium-band on-dark" aria-labelledby="piles-title">
-    <div class="container">
-      <div class="section-head reveal">
-        <p class="eyebrow eyebrow--premium">Foundations on piles &middot; Pro &middot; New</p>
-        <h2 id="piles-title">A rigid cap on piles, <span class="grad">each pile its own PileTrix Studio analysis.</span></h2>
-        <p>Stand a cap of any outline on piles in any pattern and number. Each pile is a copy of a pile analysis from a PileTrix Studio design in the same cloud job, with its own soil column, section and length. The piles carry everything: the soil under the cap is not counted.</p>
-      </div>
-      <div class="premium-showcase reveal">
-        <figure class="shot">
-          <div class="shot__frame">
-            <div class="shot__bar"><img src="/favicon.svg" alt="" width="16" height="16" /><span class="shot__title">Results &middot; Pile forces</span><span class="shot__controls" aria-hidden="true"><span class="min"></span><span class="max"></span><span class="close"></span></span></div>
-            <div class="shot__body"><img src="/images/pile-cap.svg" width="1200" height="760" loading="lazy" alt="Illustration of a pile cap on nine piles under a vertical and a lateral load, each pile coloured by its axial force over its factored resistance and the front piles labelled with their forces, the cap's badge reading PASS 0.81, beside the legend and what each pile is checked for." /></div>
-          </div>
-        </figure>
-        <div>
-          <h3>Balanced in all six directions, for every combination.</h3>
-          <p>For each combination the program finds the cap's three translations and three rotations that bring the piles' head forces into equilibrium with the load, the pile heads following the cap rigidly. A combination is accepted only when what is left unbalanced is a small fraction of the load in every direction, and the report prints it.</p>
-          <ul class="check-list check-list--premium">
-            <li>Axially, each pile's head force from its own t-z curves and tip response; in uplift, the shaft and the pile's weight</li>
-            <li>Laterally, each pile's own p-y curves in both directions, with the axial force it carries; fixed or pinned heads</li>
-            <li>A pile that reaches its axial limit sheds its share to the others, and the result says so</li>
-          </ul>
-        </div>
-      </div>
-      <div class="premium-showcase reveal">
-        <figure class="shot">
-          <div class="shot__frame">
-            <div class="shot__bar"><img src="/favicon.svg" alt="" width="16" height="16" /><span class="shot__title">Design &middot; Strut-and-Tie</span><span class="shot__controls" aria-hidden="true"><span class="min"></span><span class="max"></span><span class="close"></span></span></div>
-            <div class="shot__body"><img src="/images/screens/pile-cap-struts.webp" width="1372" height="878" loading="lazy" alt="FoundaTrix Studio: a deep pile cap on four drilled piles seen in X-ray, its strut-and-tie model drawn inside the concrete, each strut and tie coloured by its force over its design strength." /></div>
-          </div>
-        </figure>
-        <div>
-          <h3>The cap itself, designed to ACI&nbsp;318-19.</h3>
-          <p>Under the reactions its own piles give, for every strength combination. A cap with a pile close to a pedestal is deep, and is designed by strut and tie.</p>
-          <ul class="check-list check-list--premium">
-            <li>Bottom and top bars, one-way shear, and two-way shear about each pedestal, each pile and each group of close piles</li>
-            <li>A deep cap's struts, ties, nodes and anchorage by Chapter 23, drawn inside it and printed in the report</li>
-            <li>The piles' bars developed into the cap, straight, hooked or headed, and the rules under earthquake</li>
-            <li>Rectangular caps, and plans that turn in, an L or a T</li>
-          </ul>
-        </div>
-      </div>
-      <div class="premium-grid">
-        <article class="premium-card reveal"><div class="premium-card__body">
-          <span class="badge badge--premium">Layout</span>
-          <h3>Piles placed like everything else</h3>
-          <ul class="check-list check-list--premium check-list--sm">
-            <li>Pick each pile, or lay out rows and columns or a ring in one command</li>
-            <li>Each pile's head fixity, orientation and p-multiplier in its Properties</li>
-            <li>Moved, copied, turned and mirrored with its cap</li>
-          </ul>
-        </div></article>
-        <article class="premium-card reveal"><div class="premium-card__body">
-          <span class="badge badge--premium">Checks</span>
-          <h3>On every pile, by the combination's basis</h3>
-          <ul class="check-list check-list--premium check-list--sm">
-            <li>Compression and uplift against the pile's own resistances</li>
-            <li>The soil beside the pile at its worst depth, the two directions judged together</li>
-            <li>The pile's section on strength combinations, by PileTrix Studio's own checks</li>
-          </ul>
-        </div></article>
-        <article class="premium-card reveal"><div class="premium-card__body">
-          <span class="badge badge--premium">Results</span>
-          <h3>Pile forces you can see</h3>
-          <ul class="check-list check-list--premium check-list--sm">
-            <li>Each pile coloured by its axial ratio, with its force, under the combination you choose</li>
-            <li>The status lamps, the badge and the report read on the piles</li>
-            <li>A copied pile stays as copied until you bring it up to date from its PileTrix Studio design</li>
-          </ul>
-        </div></article>
-      </div>
-      <p class="types-note reveal">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
-        <span><strong>Needs PileTrix Studio's subscription as well as this program's.</strong> Not included: contact between the cap and the soil, batter piles, and the group's reduction of each pile's lateral resistance, which you state as its p-multiplier.</span>
-      </p>
-    </div>
-  </section>
-
-  <!-- ===================== Loads from StruTrix Studio ===================== -->
-  <section id="structure-link" aria-labelledby="structure-link-title">
-    <div class="container">
-      <div class="section-head reveal">
-        <p class="eyebrow eyebrow--premium">Loads from StruTrix Studio &middot; Pro &middot; New</p>
-        <h2 id="structure-link-title">A structure's support reactions, read as your footing loads.</h2>
-        <p>A <a href="https://www.strutrix.com/" target="_blank" rel="noopener">StruTrix Studio</a> structure saved in this model's cloud job gives the model its loads: its supports' reactions, as StruTrix Studio solved them and saved them with the structure, read as the loads on a footing placed at each support or on the pedestals already there. Choose File &gt; Import &gt; From StruTrix Studio and pick the structure; only one saved with a current run is read.</p>
-      </div>
-      <div class="spec-grid">
-        <div class="spec-card reveal">
-          <div class="spec-card__head"><p class="card__kicker">What is read</p><span class="badge badge--premium">Pro</span></div>
-          <h3>Its load cases or its combinations, never both</h3>
-          <ul class="check-list check-list--premium">
-            <li>Its basic load cases by category: D, L, Lr, S, R, W and E become this program's Dead, Live, Roof live, Snow, Rain, Wind and Seismic cases, a wind or earthquake case keeping its direction, combined by this program's own ASCE 7-22 combinations</li>
-            <li>A case of any other category, such as ice or wire tension, is left out and said; reading the combinations takes it in</li>
-            <li>Or its strength and allowable stress combinations, already combined, second-order effects included where StruTrix Studio analysed them so, with the dead and live factors read from each combination's terms</li>
-            <li>A service combination, one its run did not solve, and one with the seismic load effect including overstrength are not offered, and the combinations table says why</li>
-            <li>A structure with a tension-only or compression-only member, or a support spring that acts one way, is read through its combinations</li>
-          </ul>
-        </div>
-        <div class="spec-card reveal">
-          <div class="spec-card__head"><p class="card__kicker">Where the loads go</p><span class="badge badge--premium">Pro</span></div>
-          <h3>A footing at each support, or the pedestals already there</h3>
-          <ul class="check-list check-list--premium">
-            <li>A footing and a pedestal of the size you state, centred on each support; nothing is sized, so size each one as you would one you placed</li>
-            <li>Or each support's loads on the pedestal an earlier reading placed, or on the one pedestal within the tolerance you state; a support near two pedestals, or near none, is named and not read</li>
-            <li>A foundation a wizard governs is never loaded: its loads are the wizard's</li>
-            <li>The structure's origin and the angle of its axes on the site, its positions and loads turned together</li>
-            <li>Each reaction reversed into the load on the foundation at the top of the pedestal; the Source column says which rows came from the structure</li>
-          </ul>
-        </div>
-        <div class="spec-card spec-card--wide reveal">
-          <div class="spec-card__head"><p class="card__kicker">The loads follow the structure</p><span class="badge badge--premium">Pro</span></div>
-          <h3>The latest saved version, before every run</h3>
-          <ul class="check-list check-list--premium">
-            <li>Run, Run All and a results pane's own Run each ask for the structure again; a newer saved version is read onto the same pedestals in place of the one before, you are told, and one Undo takes it back</li>
-            <li>A save that changed nothing its run covers takes nothing and says nothing; a run never asks you to sign in</li>
-            <li>What you chose is read again: a combination the structure has gained is named and read only once you tick it in Update..., and one it no longer offers keeps its rows and is named</li>
-            <li>A structure that cannot be read, or whose latest version was saved with a change its run did not cover, leaves the footings it loads unanalysed, by name, until it can be read again</li>
-            <li>Supports and combinations are matched by name; one renamed or removed keeps the loads read before, and is named at the run</li>
-          </ul>
-        </div>
-      </div>
-      <p class="types-note reveal">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
-        <span><strong>Needs your own StruTrix Studio subscription or trial as well as this program's Pro.</strong> A StruTrix Studio trial starts the first time you sign in to StruTrix Studio, so to read a structure a colleague saved in the job, sign in to StruTrix Studio once yourself. Not yet done: the calculation report does not print which version of the structure was read, and several supports are not grouped under one combined footing.</span>
-      </p>
-    </div>
-  </section>
-
   <!-- ===================== Report ===================== -->
   <section id="report" class="alt-band" aria-labelledby="report-title">
     <div class="container">
       <div class="feature-row feature-row--flip reveal">
         <div class="feature-row__text">
-          <p class="eyebrow">Calculation report &middot; Free</p>
-          <h3 id="report-title">A calculation package a reviewer can follow.</h3>
-          <p>A typeset PDF in which every derivation is printed twice: once symbolically, and once with your numbers and units substituted, each beside the clause it comes from. It is free for everyone, with no account needed, and the same document in every plan; a foundation on piles is reported with both programs' subscriptions, since it prints PileTrix Studio's analyses of its piles.</p>
+          <p class="eyebrow">Calculation report</p>
+          <h2 id="report-title">A calculation package a reviewer can follow.</h2>
+          <p>A typeset PDF in which every derivation is printed twice: once symbolically, and once with your numbers and units substituted, each beside the clause it comes from. It is free for everyone, with no account needed, and the same document in every plan; a foundation on piles is reported with Pro in both programs, since it prints PileTrix Studio's analyses of its piles.</p>
           <ul class="check-list">
             <li>Your firm's name, logo and the line under it on the cover and the page headers <span class="badge badge--premium">Pro</span></li>
             <li>Dimensioned figures of the footing, the pedestals, the reinforcement and the anchorage, on your paper size</li>
@@ -586,33 +319,8 @@
     </div>
   </section>
 
-  <!-- ===================== BIM ===================== -->
-  <section id="bim" aria-labelledby="bim-title">
-    <div class="container">
-      <div class="feature-row reveal">
-        <div class="feature-row__text">
-          <p class="eyebrow eyebrow--premium">IFC &amp; Revit export &middot; Pro</p>
-          <h3 id="bim-title">Coordinate the foundation with everyone else's model.</h3>
-          <p>The physical model is written from the document, never from the screen: IFC 4.3 for any openBIM tool, or a Revit exchange file that the included Ramisoft Revit add-in builds as native, editable Revit elements.</p>
-          <ul class="check-list check-list--premium">
-            <li>Footings, pedestals, straps and pits, with property sets and quantities</li>
-            <li>Reinforcement from the current design as real bars; anchor rods with nuts, washers and drilled base plates</li>
-            <li>SI units at the boundary and stable identities, so exporting again updates the model</li>
-            <li>One add-in for Revit 2025, 2026 and 2027, run and tested in Revit 2026</li>
-          </ul>
-        </div>
-        <figure class="shot">
-          <div class="shot__frame">
-            <div class="shot__bar"><img src="/favicon.svg" alt="" width="16" height="16" /><span class="shot__title">BIM viewer &mdash; Area 200 Foundations.ifc</span><span class="shot__controls" aria-hidden="true"><span class="min"></span><span class="max"></span><span class="close"></span></span></div>
-            <div class="shot__body"><img src="/images/screens/bim-export.webp" width="1200" height="759" loading="lazy" alt="The exported model in a third-party BIM viewer: the pipe rack's steel carrying insulated lines, and the vessels standing on their base rings with every anchor rod and nut." /></div>
-          </div>
-        </figure>
-      </div>
-    </div>
-  </section>
-
   <!-- ===================== Cloud ===================== -->
-  <section id="cloud" class="alt-band" aria-labelledby="cloud-title">
+  <section id="cloud" aria-labelledby="cloud-title">
     <div class="container">
       <div class="section-head reveal">
         <p class="eyebrow">Cloud &middot; Free account</p>
@@ -635,7 +343,7 @@
     <div class="container">
       <div class="assistant reveal">
         <div class="assistant__text">
-          <p class="eyebrow">AI assistants &middot; New</p>
+          <p class="eyebrow">AI assistants &middot; Free account</p>
           <h2 id="assistant-title">Create foundations from your AI assistant.</h2>
           <p>FoundaTrix Studio's cloud has a connector for AI assistants that accept custom MCP connectors, Claude among them. Give your assistant a vendor's cut sheet, a drawing or your notes, and it can create the foundation in your cloud job. The program behind it is the same one: a wizard foundation is checked by the wizard pages' own checks and sized by the same calculation as Build Foundation, and a footing by the checks the Validation pane shows.</p>
           <ul class="check-list">
@@ -644,7 +352,8 @@
             <li>It searches every project and model you can open, of all three programs, by project, history, inputs, distance or a description of the work</li>
             <li>Missing information is reported and asked for, never invented; nothing is saved until the inputs pass</li>
           </ul>
-          <p class="assistant__note">How to connect your assistant is explained in the program's user's manual (Help &gt; User's Manual). Checking inputs, searching by project and creating a footing need only an account; creating a wizard foundation or a foundation on piles, and searching by a foundation's inputs, need the subscription the desk does, free during the 30-day promotional period. Where your assistant's workspace cannot reach the cloud, ask it for a model file and open it with File &gt; Open Model File: it is checked and built as the cloud would build it, and opens as a new model, not yet saved. A model an assistant creates has not been analysed: open it, run the analysis and check its inputs against the source, as you would a colleague's.</p>
+          <p class="assistant__note">The manual inside the program explains how to connect (Help &gt; User's Manual). Creating a wizard foundation or one on piles, and searching by a foundation's inputs, need Pro or its trial. Where your assistant cannot reach the cloud, ask it for a model file and open it with File &gt; Open Model File.</p>
+          <p class="assistant__note">A model an assistant creates has not been analysed: open it, run the analysis and check its inputs against the source, as you would a colleague's.</p>
         </div>
         <figure class="assistant__art">
           <img src="/images/assistant-connector.svg" width="1200" height="760" loading="lazy" alt="Illustration: an engineer asks an AI assistant to create an exchanger foundation from a datasheet; the assistant reads the model type's description, finds two inputs missing and asks for them, then validates and creates the model, which appears in the job in the FoundaTrix cloud. Beside it, what the program does behind the connector." />
@@ -655,8 +364,8 @@
           <img src="/images/assistant-whatif.svg" width="1200" height="760" loading="lazy" alt="Illustration: an engineer asks an AI assistant to try a failing footing a foot longer on every side and, separately, thicker; both versions run in FoundaTrix Studio on the engineer's computer, the longer one passes and is proposed, and the engineer's Assistant Requests pane shows its changes and results with Apply and Decline." />
         </figure>
         <div class="assistant__text">
-          <p class="eyebrow">What-if on your computer &middot; New</p>
-          <h2>Let it run the what-ifs. You decide what changes.</h2>
+          <p class="eyebrow">What-if on your computer &middot; Free account</p>
+          <h2>It runs the options. You decide what changes.</h2>
           <p>With the program open and you signed in, your assistant can read a footing of the model you have open, change what you asked for, and run the versions on your own computer, with this program's own analysis and design. The cloud only passes the requests along; it runs nothing.</p>
           <ul class="check-list">
             <li>Off until you allow it, on each computer; every request listed in the Assistant Requests pane, with Cancel</li>
@@ -664,9 +373,28 @@
             <li>Bearing, overturning, sliding and the design for each version, beside the footing as it stands</li>
             <li>A proposal lists every change and its results; Apply builds it in as one change that Ctrl+Z takes back</li>
           </ul>
-          <p class="assistant__note">Your open model never changes unless you click Apply. A version that would add a wizard's questionnaire or piles your subscriptions do not cover is refused, as it is at the desk. The inputs read and a summary of each run go to the cloud and are kept for 24 hours; see the <a href="/privacy/">privacy policy</a>.</p>
+          <p class="assistant__note">Your open model never changes unless you click Apply. The inputs read and a summary of each run go to the cloud and are kept for 24 hours; see the <a href="/privacy/">privacy policy</a>.</p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- ===================== Pro ===================== -->
+  <section id="pro" class="premium-band on-dark" aria-labelledby="pro-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow eyebrow--premium">Pro</p>
+        <h2 id="pro-title">The Pro features, each with its own section.</h2>
+        <p>What goes with the foundation: its loads, its steel, its piles and its place in the project&rsquo;s model. Free for 30 days from your first sign-in.</p>
+      </div>
+      <ul class="pro-links pro-links--3 reveal">
+        <li id="wizards"><a href="/pro/#wizards"><strong>Foundation wizards</strong><span>Vessels, exchangers, substation equipment, and pipe supports and racks</span></a></li>
+        <li id="steel"><a href="/pro/#steel"><strong>Steel design</strong><span>Stands and racks to AISC 360-22, base plates to Design Guide 1</span></a></li>
+        <li id="deformed"><a href="/pro/#deformed"><strong>Deformed shape</strong><span>Each frame&rsquo;s sway under each combination</span></a></li>
+        <li id="piles"><a href="/pro/#piles"><strong>Foundations on piles</strong><span>Rigid caps on PileTrix Studio analyses, designed to ACI 318-19</span></a></li>
+        <li id="structure-link"><a href="/pro/#structure-link"><strong>Loads from StruTrix Studio</strong><span>A structure&rsquo;s support reactions as footing loads</span></a></li>
+        <li id="bim"><a href="/pro/#bim"><strong>IFC 4.3 and Revit</strong><span>Bars, rods and drilled plates in everyone else&rsquo;s model</span></a></li>
+      </ul>
     </div>
   </section>
 
@@ -676,21 +404,18 @@
       <div class="section-head reveal">
         <p class="eyebrow">Limits</p>
         <h2 id="limits-title">What it does not do, said plainly.</h2>
-        <p>So you know what still needs doing elsewhere. The user's manual lists every assumption and every limit.</p>
+        <p>So you know what still needs doing elsewhere. The user&rsquo;s manual lists every assumption and every limit.</p>
       </div>
       <div class="card-grid">
-        <div class="card reveal">
-          <h3>The soil response is not modelled</h3>
-          <p>No subgrade modulus, settlement or bearing capacity from soil strength parameters. The allowable bearing pressure is your geotechnical engineer's, taken as given.</p>
-        </div>
-        <div class="card reveal">
-          <h3>Post-installed anchors</h3>
-          <p>Deliberately absent: their strengths come from product evaluation reports, not from Chapter 17's equations.</p>
-        </div>
-        <div class="card reveal">
-          <h3>Lateral earth pressure</h3>
-          <p>Not a load case. Passive resistance enters sliding only when you supply a coefficient.</p>
-        </div>
+        <div class="card reveal"><h3>Rigid foundations only</h3><p>The foundation must be stiff enough for the pressure to vary linearly across the base. A flexible mat on springs is outside the program.</p></div>
+        <div class="card reveal"><h3>The soil under a footing</h3><p>No settlement, subgrade modulus or bearing capacity from soil strength. The allowable bearing pressure is your geotechnical engineer&rsquo;s, taken as given. Under a pile cap, each pile&rsquo;s own soil response is modelled by PileTrix Studio.</p></div>
+        <div class="card reveal"><h3>Loads you enter</h3><p>For a footing you draw, the wind and earthquake loads are yours to enter; the wizards work them out. The flood and ice combinations are not generated, and lateral earth pressure is not a load case.</p></div>
+        <div class="card reveal"><h3>Post-installed anchors</h3><p>Deliberately absent: their strengths come from product evaluation reports, not from Chapter 17&rsquo;s equations.</p></div>
+        <div class="card reveal"><h3>Straps</h3><p>One strap a footing, joining two footings at the same bearing level, and kept clear of the soil. Seismic foundation ties between footings are not designed.</p></div>
+        <div class="card reveal"><h3>Foundations on piles</h3><p>No batter piles and no soil contact under the cap; you state the group&rsquo;s p-multipliers. A wizard&rsquo;s foundation goes on piles only once it is released.</p></div>
+        <div class="card reveal"><h3>Steel beyond the base</h3><p>Members, base plates and the column&rsquo;s weld are designed. Other steel connections, AISC 341 detailing, and a vessel&rsquo;s own base ring and skirt are not.</p></div>
+        <div class="card reveal"><h3>BIM exports</h3><p>A pile cap is written to IFC and Revit without its piles.</p></div>
+        <div class="card reveal"><h3>Reviewed by an engineer</h3><p>Results must be reviewed by a licensed engineer before they are relied on in a stamped submittal.</p></div>
       </div>
     </div>
   </section>
@@ -746,7 +471,8 @@
         <h2>Product</h2>
         <ul>
           <li><a href="/features/">Features</a></li>
-          <li><a href="/#pro">Pro</a></li>
+          <li><a href="/pro/">Pro</a></li>
+          <li><a href="/verification/">Verification</a></li>
           <li><a href="/pricing/">Pricing</a></li>
           <li><a href="/whats-new/">What's new</a></li>
           <li><a href="/#download">Download</a></li>
