@@ -19,7 +19,7 @@
 - It is not a student, educational or evaluation edition: it is the same professional program in every plan, and nothing in the terms of use restricts commercial use.
 - A free account adds cloud jobs shared with PileTrix Studio and StruTrix Studio, version history, a recycle bin, worked examples to open as your own copy, an AI assistant connector, and 30 days of every Pro feature from the first sign-in.
 - Pro features are a separate set: the foundation wizards for vertical vessels, horizontal vessels and heat exchangers, substation equipment and pipe supports; steel design of stands and racks to AISC 360-22; your firm's name and logo on the report; IFC 4.3 and Revit export; the job map and address lookup; sharing jobs with your organization; foundations on piles with the cap designed to ACI 318-19, a deep cap by strut and tie (which also need a PileTrix Studio Pro or trial); and loads read from a StruTrix Studio structure (which also need a StruTrix Studio Pro or trial).
-- Pro costs $69 a month or $690 a year for FoundaTrix Studio, or $169 a month or $1,690 a year for TripleTrix, all three programs together, in US dollars before tax. Once sales open it is sold by our merchant of record, which takes the payment; until then, and before you decide, every Pro feature is free to try.
+- Pro costs $69 a month or $690 a year for FoundaTrix Studio, or $169 a month or $1,690 a year for TripleTrix, all three programs together, in US dollars before tax. It is on sale now, bought inside the program from its Subscription window and sold by our merchant of record, which takes the payment; before you decide, every Pro feature is free to try.
 
 ## Verification
 
